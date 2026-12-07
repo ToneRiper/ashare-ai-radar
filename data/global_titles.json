@@ -1,7 +1,15 @@
 [
   {
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+  },
+  {
     "title": "Expanding AI access for California’s public servants",
     "link": "https://openai.com/index/expanding-ai-access-california-government"
+  },
+  {
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
   },
   {
     "title": "How we measure alignment",
@@ -110,14 +118,6 @@
   {
     "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
     "link": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast"
-  },
-  {
-    "title": "Get started with Daybreak Blue",
-    "link": "https://openai.com/business/learn/daybreak-blue-onboarding-demo"
-  },
-  {
-    "title": "Explore the Codex Security Plugin",
-    "link": "https://openai.com/business/learn/codex-security-plugin-demo"
   },
   {
     "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
@@ -312,6 +312,10 @@
     "link": "https://www.cnbc.com/2026/11/19/walmart-wmt-q3-2026-earnings.html"
   },
   {
+    "title": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
+    "link": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
+  },
+  {
     "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
     "link": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html"
   },
@@ -428,8 +432,68 @@
     "link": "https://www.cnbc.com/2026/11/25/tech-stocks-softbank-group-advantest-sk-hynix-samsung.html"
   },
   {
-    "title": "Russia accuses NATO member Estonia of hostile actions ‘on the verge of unleashing open war’",
-    "link": "https://www.cnbc.com/2026/11/24/russia-estonia-ukraine-war-nato-finland.html"
+    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+  },
+  {
+    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+    "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+  },
+  {
+    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+    "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+  },
+  {
+    "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+    "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/"
+  },
+  {
+    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+    "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+  },
+  {
+    "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+    "link": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
+  },
+  {
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+  },
+  {
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+  },
+  {
+    "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+    "link": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/"
+  },
+  {
+    "title": "Jensen Huang does not recall",
+    "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+  },
+  {
+    "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+    "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
+  },
+  {
+    "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+    "link": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/"
+  },
+  {
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+  },
+  {
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+  },
+  {
+    "title": "Yo is back to remind us of a time when the internet was fun",
+    "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
+  },
+  {
+    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
   },
   {
     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
@@ -448,228 +512,116 @@
     "link": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/"
   },
   {
-    "title": "Data centers and startups face big changes with new permitting bill",
-    "link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/"
+    "title": "Eisenkot Says He Has Coalition to Oust Netanyahu as Houthi Drone Hits Riyadh",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-07/horizons-middle-east-africa-12-7-2026-video"
   },
   {
-    "title": "The biggest obstacle to runaway AI is paying for compute",
-    "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
+    "title": "Anthropic CEO Says US Shouldn’t Pause AI Unless China Joins",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/anthropic-ceo-says-us-shouldn-t-pause-ai-unless-china-joins"
   },
   {
-    "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-    "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/"
+    "title": "Cyberattacks Cause LG Energy Shutdown, Derail Biggest Japan IPO",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/cyberattacks-cause-lg-energy-shutdown-derail-biggest-japan-ipo"
   },
   {
-    "title": "T. Rowe Price raises $880M for late-stage startups",
-    "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
+    "title": "Wall Street’s 23-Hour Trading Day Begins, Tech Stocks Dominate",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-07/wall-street-s-23-hour-day-begins-tech-stocks-dominate-video"
   },
   {
-    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+    "title": "Battery Maker LG Energy Halts Global Output After Cyberattack",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/lg-energy-halts-all-global-output-after-cyberattack-shares-drop"
   },
   {
-    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-    "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+    "title": "Koc to Acquire Güntner in $1.8 Billion Data Center Cooling Bet",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/koc-to-acquire-guntner-in-1-8-billion-data-center-cooling-bet"
   },
   {
-    "title": "Inference startup Baseten raises $3B at $30B valuation",
-    "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+    "title": "Samsung’s Pricey Modexus Deal Shows Heated AI Cooling Race",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/samsung-s-pricey-modexus-deal-shows-heated-race-for-ai-cooling"
   },
   {
-    "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
-    "link": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/"
+    "title": "Russia Tests Landing System for Long-Delayed Crewed Spacecraft",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/russia-tests-landing-system-for-long-delayed-crewed-spacecraft"
   },
   {
-    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-    "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+    "title": "Data Center Fears Spur 40% Cut to Neocloud Spending Outlook",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes"
   },
   {
-    "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
-    "link": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
+    "title": "NTT Eyes Partners to Chase 3-Gigawatt Data Center Growth Target",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/ntt-eyes-partners-to-chase-3-gigawatt-data-center-growth-target"
   },
   {
-    "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
-    "link": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
+    "title": "Nvidia’s Huang to Confront More Questions as Crisis Worsens",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/nvidia-s-huang-to-confront-more-questions-as-scandal-deepens"
   },
   {
-    "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-    "link": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+    "title": "Severe Encryption Risks Spur Rare Show of Unity Among AI Titans",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says"
   },
   {
-    "title": "The most important indicator in AI hasn’t turned red yet",
-    "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+    "title": "LG Suspends Global Battery Output After Cyberattack",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-07/lg-suspends-global-battery-output-after-cyberattack-video"
   },
   {
-    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+    "title": "StanChart Outage Persists as Security Measures Put in Place",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/stanchart-restores-mobile-banking-services-after-major-outage"
   },
   {
-    "title": "YouTube TV’s base plan price is increasing by $7",
-    "link": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/"
+    "title": "Wise Looks to Crowded Middle East Payments Market for Growth",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/wise-looks-to-crowded-middle-east-payments-market-for-growth"
   },
   {
-    "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
-    "link": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/"
+    "title": "Moore Threads Shares Rise as Lockup of $1.2 Billion IPO Expires",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/moore-threads-shares-rise-as-lockup-of-1-2-billion-ipo-expires"
   },
   {
-    "title": "Nvidia CEO Had Security Clearance Until November, Lawmaker Says",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-ceo-had-security-clearance-until-november-lawmaker-says"
+    "title": "SoftBank Credit Risk Hits Highest Since 2009 on OpenAI Concerns",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes"
   },
   {
-    "title": "Power On: Meta’s Design Chief on the New Muse Charm",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-04/power-on-meta-s-design-chief-on-the-new-muse-charm"
+    "title": "DOJ Says No Evidence Huang, Nvidia Committed Crime",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-07/doj-says-no-evidence-huang-nvidia-committed-crime-video"
   },
   {
-    "title": "EBay Removes $100 Million GameStop Auction Over Policy Violation",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/ebay-to-remove-100-million-gamestop-auction-citing-violation"
+    "title": "Kioxia Shares Advance After $14 Billion Buyback Announcement",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/kioxia-shares-poised-to-advance-after-14-billion-buyback-plans"
   },
   {
-    "title": "Crypto Space Is 'Melting' Due to AI Fears, McGlone Says",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-04/ai-fears-shake-crypto-oil-extends-declines-video"
+    "title": "Japan Stocks to Rally on AI as Yen Slips More: Markets Pulse",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/japan-stocks-to-rally-on-ai-as-yen-slips-more-markets-pulse"
   },
   {
-    "title": "Texas Watchdog’s Cyber Outage Is Threatening to Stall Data Center Permits",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/texas-watchdog-s-cyber-outage-is-threatening-to-stall-data-center-permits"
+    "title": "China Vows Support for Stocks Again as Xi Turns Cautious on 2027",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/china-affirms-monetary-fiscal-policy-stances-stock-market-stabilization-mechanism-politburo"
   },
   {
-    "title": "Odd Lots: Electronic Arts Co-Founder on the Zen of Video Games",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-04/electronic-arts-co-founder-on-the-zen-of-video-games-video"
+    "title": "German Factory Orders Unexpectedly Sink on Cars, Machinery",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/german-factory-orders-unexpectedly-sink-on-cars-machinery"
   },
   {
-    "title": "Jeffrey Cleveland: Jobs Report Like This 'Takes Pressure Out of the Fed'",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-04/cleveland-jobs-report-takes-pressure-out-of-the-fed-video"
+    "title": "BOK Member Kim Cites Varying Concerns From Rate-Hike Dissenters",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/bok-member-kim-cites-varying-concerns-from-rate-hike-dissenters"
   },
   {
-    "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo"
+    "title": "UK Salaries Rise at Slowest Pace in Six Months, Recruiters Say",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/uk-salaries-rise-at-slowest-pace-in-six-months-recruiters-say"
   },
   {
-    "title": "Xerox Spinoff Conduent Faces Board Seat Bid by Deason Trust",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/conduent-faces-bid-for-board-control-by-darwin-deason-s-trust"
+    "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes"
   },
   {
-    "title": "US Jobs Shock, AI Trade Rattles Markets",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-open-interest-12-4-2026-video"
+    "title": "Australia Set to Pause World’s Most Aggressive Rate-Hiking Cycle",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/australia-set-to-pause-world-s-most-aggressive-rate-hiking-cycle"
   },
   {
-    "title": "Wall Street Is Preparing for a Stock Market That Never Sleeps",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-04/wall-street-is-preparing-for-a-stock-market-that-never-sleeps"
+    "title": "ECB’s Moulin Says December Rate Hike ‘Probably Necessary’",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/ecb-s-moulin-says-december-rate-hike-probably-necessary"
   },
   {
-    "title": "Nvidia Shares Slide as Huang Faces Mounting Scrutiny",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-tech-12-04-2026-video"
-  },
-  {
-    "title": "Nvidia's Export Controls Face Scrutiny After Huang Testimony",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-s-export-controls-face-scrutiny-after-testimony-video"
-  },
-  {
-    "title": "Covenant Raises $500 Million to Scale Missile Production",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-04/covenant-raises-500-million-to-scale-missile-production-video"
-  },
-  {
-    "title": "Nvidia Scrutiny and AI Spending Fears Rattle Tech Stocks",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-scrutiny-and-ai-spending-fears-rattle-tech-stocks-video"
-  },
-  {
-    "title": "Power On: CTO Andrew Bosworth on Meta’s Muse AI-Driven Platform",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-04/power-on-cto-andrew-bosworth-on-meta-s-muse-ai-driven-platform"
-  },
-  {
-    "title": "Emerging Currencies Trim Losses on Weak Payrolls; Stocks Sink",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/emerging-market-stocks-slide-as-ai-doubts-grow-ahead-of-us-data"
-  },
-  {
-    "title": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
-  },
-  {
-    "title": "Crypto’s Crisis of Faith Grows Over AI Threat",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-04/crypto-s-crisis-of-faith-grows-over-ai-threat-video"
-  },
-  {
-    "title": "‘Iron Man’ Game Pulled From Game Awards After Trailer Leak: Game On",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-04/-iron-man-game-pulled-from-game-awards-after-trailer-leak-game-on"
-  },
-  {
-    "title": "US Leisure Jobs Set for First Non-Recession Drop Since 1940s",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/us-leisure-jobs-set-for-first-non-recession-drop-since-1940s"
-  },
-  {
-    "title": "US Jobs See Surprise Drop, Extending Run of Uneven Hiring",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/us-employers-unexpectedly-cut-6-000-jobs-unemployment-falls"
-  },
-  {
-    "title": "Mozambique Targets Global Tech Giants With Digital Tax Rules",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/mozambique-targets-global-tech-giants-with-digital-tax-rules"
-  },
-  {
-    "title": "Consumers Feeling Better But Still Frustrated About Prices, UMich's Hsu Says",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-04/consumers-feeling-better-but-frustrated-umich-s-hsu-video"
-  },
-  {
-    "title": "Chile’s Soaring Labor Costs Deepen Monetary Policy Dilemma",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/chile-s-soaring-labor-costs-exacerbate-monetary-policy-dilemma"
-  },
-  {
-    "title": "US Consumer Sentiment Rises to 10-Month High on Outlook",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/us-consumer-sentiment-rises-to-10-month-high-on-economic-outlook"
-  },
-  {
-    "title": "Canada Rate Hike Near Certain After Unemployment Rate Drops",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/canada-employment-up-23-900-in-november-jobless-rate-falls"
-  },
-  {
-    "title": "US Jobs Report November 2026: Key Takeaways on Employment, Payrolls",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/us-jobs-report-november-2026-key-takeaways-on-employment-payrolls"
-  },
-  {
-    "title": "ECB May Lift Rates to Level That Squeezes Growth, Nagel Says",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/ecb-may-lift-rates-to-level-that-squeezes-growth-nagel-says"
-  },
-  {
-    "title": "Bank of Russia to Extend Relief on Corporate Loan Restructuring",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/bank-of-russia-to-extend-relief-on-corporate-loan-restructuring"
-  },
-  {
-    "title": "Colombia’s Fiscal Rescue Bill Clears First Congress Vote",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/colombia-s-fiscal-rescue-bill-clears-first-congressional-vote"
-  },
-  {
-    "title": "Economists See Fed Hiking Twice Over Coming Months: Survey",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/economists-see-fed-hiking-twice-more-over-coming-months-survey"
-  },
-  {
-    "title": "Hungary Plans ‘Tinder-Like’ Funding Vehicle to Boost Investment",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/magyar-outlines-plan-to-tap-bank-savings-for-economic-revival"
-  },
-  {
-    "title": "Indian Households See Price Pressures Rising, RBI Survey Finds",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/indian-households-see-price-pressures-rising-rbi-survey-finds"
-  },
-  {
-    "title": "US Jobs Report November 2026: Live News on Employment, Payrolls",
-    "link": "https://www.bloomberg.com/news/live-blog/2026-12-04/us-employment-report-for-november-live-updates"
-  },
-  {
-    "title": "Cap-Haitien Is Booming Beyond the Grip of Haiti’s Gang Violence",
-    "link": "https://www.bloomberg.com/news/features/2026-12-04/cap-haitien-is-booming-beyond-the-grip-of-haiti-s-gang-violence"
-  },
-  {
-    "title": "How China’s 2027 Economic Plans May Be Shaped by Latest US Action",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-04/how-china-s-2027-economic-plans-may-be-shaped-by-latest-us-action"
-  },
-  {
-    "title": "India’s Growth Boom Gives RBI Room to Get Tough on Inflation",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/india-s-growth-boom-gives-rbi-room-to-get-tough-on-inflation"
-  },
-  {
-    "title": "France to Miss Deficit and Growth Targets, OECD Says",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/france-to-miss-deficit-and-economic-growth-targets-oecd-says"
-  },
-  {
-    "title": "ECB’s Radev Says Another Rate Hike Is a Real Possibility",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/ecb-s-radev-says-another-rate-hike-is-a-real-possibility"
+    "title": "National Rally Signals It Won’t Block French Budget If Revisable",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-06/national-rally-signals-it-won-t-block-french-budget-if-revisable"
   },
   {
     "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
@@ -712,43 +664,43 @@
     "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
   },
   {
-    "title": "The Verge’s 2026 holiday gift guide",
-    "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
+    "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
+    "link": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero"
   },
   {
-    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-    "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+    "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+    "link": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"
   },
   {
-    "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-    "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale"
+    "title": "Apple could build an App Store for AI agents",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
   },
   {
-    "title": "Sonos adds iPhone home screen widgets to its iOS app",
-    "link": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets"
+    "title": "The uncredited father of the CD has died",
+    "link": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died"
   },
   {
-    "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
-    "link": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix"
+    "title": "YouTube is demonetizing AI music",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
   },
   {
-    "title": "Jensen Huang’s testimony does not compute",
-    "link": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute"
+    "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+    "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review"
   },
   {
-    "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
-    "link": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale"
+    "title": "There are too many yearly app recaps",
+    "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many"
   },
   {
-    "title": "The Kindle is finally a great gadget",
-    "link": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review"
+    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
   },
   {
-    "title": "DoorDash systems were hacked using ‘automated AI tools’",
-    "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+    "title": "Yo, one of the most pointless apps ever, is back",
+    "link": "https://www.theverge.com/tech/1050940/yo-social-app-back"
   },
   {
-    "title": "Valve’s canceled indie showcase has left some developers scrambling",
-    "link": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled"
+    "title": "Fortnite launches its ‘next era’ with a new way to play",
+    "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person"
   }
 ]
