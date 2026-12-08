@@ -1,5 +1,13 @@
 [
   {
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+  },
+  {
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "link": "https://openai.com/index/millennium-expands-openai-access"
+  },
+  {
     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
     "link": "https://openai.com/index/joint-statement-recent-advances-cryptography"
   },
@@ -44,12 +52,12 @@
     "link": "https://openai.com/business/customer-stories/godaddy"
   },
   {
-    "title": "Momentic builds software tests that adapt as products change",
-    "link": "https://openai.com/business/customer-stories/momentic"
-  },
-  {
     "title": "Bringing dots to more people in ChatGPT",
     "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+  },
+  {
+    "title": "Momentic builds software tests that adapt as products change",
+    "link": "https://openai.com/business/customer-stories/momentic"
   },
   {
     "title": "OpenAI and AWS expand partnership at re:Invent",
@@ -80,12 +88,12 @@
     "link": "https://openai.com/business/customer-stories/intentful-dots"
   },
   {
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
-    "link": "https://openai.com/business/customer-stories/clay-plugins-openai"
-  },
-  {
     "title": "How iFood scales coding agents across 15,000 repositories",
     "link": "https://openai.com/business/customer-stories/ifood"
+  },
+  {
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "link": "https://openai.com/business/customer-stories/clay-plugins-openai"
   },
   {
     "title": "OpenAI and Cisco introduce Shirudo",
@@ -112,12 +120,8 @@
     "link": "https://openai.com/business/customer-stories/hebbia"
   },
   {
-    "title": "Can AI help scientists identify promising drug candidates?",
-    "link": "https://openai.com/index/introducing-medchembench"
-  },
-  {
-    "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-    "link": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast"
+    "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+    "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
   },
   {
     "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
@@ -188,8 +192,8 @@
     "link": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
   },
   {
-    "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
-    "link": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/"
+    "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
+    "link": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html"
   },
   {
     "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
@@ -308,8 +312,8 @@
     "link": "https://www.cnbc.com/2026/11/20/clothing-prices-polyester-cotton-quality.html"
   },
   {
-    "title": "A24 is having a great year at the box office. That could give HBO Max a streaming edge",
-    "link": "https://www.cnbc.com/2026/11/20/a24-box-office-hbo-max.html"
+    "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
+    "link": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html"
   },
   {
     "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
@@ -428,16 +432,68 @@
     "link": "https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html"
   },
   {
-    "title": "China’s factories are growing profits again, but the AI boom is picking the winners",
-    "link": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html"
+    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+    "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
+  },
+  {
+    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+  },
+  {
+    "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+    "link": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/"
+  },
+  {
+    "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+    "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+  },
+  {
+    "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+    "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+  },
+  {
+    "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+    "link": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/"
+  },
+  {
+    "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+    "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/"
+  },
+  {
+    "title": "Nori launches an AI agent to help families manage their everyday lives",
+    "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
+  },
+  {
+    "title": "Nvidia keeps finding out about chip diversion from journalists",
+    "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/"
+  },
+  {
+    "title": "Roblox brings its AI game creation tool Build to the US",
+    "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/"
+  },
+  {
+    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+  },
+  {
+    "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+    "link": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/"
+  },
+  {
+    "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+    "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
+  },
+  {
+    "title": "The Commodore Callback is the coolest and most functional flip phone",
+    "link": "https://techcrunch.com/2026/12/08/the-commodore-callback-is-the-coolest-and-most-functional-flip-phone/"
   },
   {
     "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
     "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
   },
   {
-    "title": "Move other lithium-ion. Thermal batteries are heating up.",
-    "link": "https://techcrunch.com/2026/12/08/move-other-lithium-ion-thermal-batteries-are-heating-up/"
+    "title": "Move over lithium-ion. Thermal batteries are heating up.",
+    "link": "https://techcrunch.com/2026/12/08/move-over-lithium-ion-thermal-batteries-are-heating-up/"
   },
   {
     "title": "Instinct and DoorDash team up for agent-led deliveries",
@@ -456,148 +512,156 @@
     "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
   },
   {
-    "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
-    "link": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/"
+    "title": "Bitcoin Enters Longest Bear Market on Record, Down About 68%",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-08/bitcoin-enters-longest-bear-market-on-record-video"
   },
   {
-    "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-    "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/"
-  },
-  {
-    "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
-    "link": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
-  },
-  {
-    "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
-    "link": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/"
-  },
-  {
-    "title": "Reddit tightens teens’ access to chat, mature content, and more",
-    "link": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/"
-  },
-  {
-    "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
-    "link": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/"
-  },
-  {
-    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-    "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
-  },
-  {
-    "title": "The New York Times is acquiring Letterboxd for $330M",
-    "link": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"
-  },
-  {
-    "title": "DoorDash data breach leaks over 273M users’ addresses",
-    "link": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
-  },
-  {
-    "title": "LG’s battery business resumes partial production after cyberattack",
-    "link": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/"
-  },
-  {
-    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-    "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
-  },
-  {
-    "title": "Cohere updates its open source transcription model, launches a nano version",
-    "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
-  },
-  {
-    "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-    "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
-  },
-  {
-    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-    "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
-  },
-  {
-    "title": "O'Hanley: AI Investment Goes Beyond Infrastructure",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-08/o-hanley-ai-investment-should-go-beyond-infrastructure-video"
-  },
-  {
-    "title": "China Targets US AI Lead With New Humanoid Robot Export Controls",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-08/china-targets-us-ai-lead-with-new-humanoid-robot-export-controls"
-  },
-  {
-    "title": "BofA’s Raedler Says Market Is Starting to Sense AI Boom’s Peak",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/bofa-s-raedler-says-market-is-starting-to-sense-ai-boom-s-peak"
-  },
-  {
-    "title": "From JPMorgan to Nestle: Tracking Cyberattacks and Outages",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/from-jpmorgan-to-lg-tracking-global-cyberattacks-and-outages"
-  },
-  {
-    "title": "Token Volume Is Problem in AI Trade, BofA's Raedler Says",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-08/token-volume-is-problem-in-ai-trade-bofa-s-raedler-says-video"
-  },
-  {
-    "title": "UK Plans One of World’s Strictest Social Media Bans From May",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/uk-to-kick-off-one-of-world-s-strictest-social-media-bans-in-may"
-  },
-  {
-    "title": "Standard Chartered CEO Winters Speaks on Cyber Risks",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-08/standard-chartered-ceo-winters-speaks-on-cyber-risks-video"
-  },
-  {
-    "title": "Microsoft, Amazon Cloud Units Hit by EU’s Big Tech Rules",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-amazon-cloud-units-hit-by-eu-s-big-tech-rules"
-  },
-  {
-    "title": "Can Crypto Survive the AI and Quantum Computing Threat?",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-08/can-crypto-survive-the-ai-and-quantum-computing-threat-video"
-  },
-  {
-    "title": "Israel’s Rafael Forms India Defense Venture With Centum",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/israel-s-rafael-forms-india-defense-venture-with-centum"
-  },
-  {
-    "title": "Anthropic Pact Makes Lab Firm Tecan a Top Stock on AI Drug Bets",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-pact-makes-lab-firm-tecan-top-stock-ai-drug-bets"
-  },
-  {
-    "title": "India’s Blue-Chip Comeback May Gather Pace After RBI Rate Hike",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/india-s-blue-chip-comeback-may-gather-pace-after-rbi-rate-hike"
+    "title": "Anthropic Bans Its Claude AI From Attempts to Break Cryptography",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography"
   },
   {
     "title": "AI Quantum Computing Discoveries Presents Threats to World’s Secrets",
     "link": "https://www.bloomberg.com/news/features/2026-12-08/ai-quantum-computing-discoveries-presents-threats-to-world-s-secrets"
   },
   {
-    "title": "Bloomberg Africa Startups to Watch List 2027: How to Apply",
-    "link": "https://www.bloomberg.com/news/features/2026-12-08/bloomberg-africa-startups-to-watch-list-2027-how-to-apply"
+    "title": "Banks Seek to Offload Final Piece of Stuck Pellera Software Debt",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/banks-seek-to-offload-final-piece-of-stuck-pellera-software-debt"
   },
   {
-    "title": "Trump Administration Moves to Boost Cyber Threat Reporting",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/trump-administration-moves-to-boost-cyber-threat-reporting"
+    "title": "ChatGPT Told Alleged Canada Mass Shooter She’d Be ‘Worshipped’",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/chatgpt-told-alleged-canada-mass-shooter-she-d-be-worshipped"
   },
   {
-    "title": "Nvidia Gave China Assurances to Win Approval to Buy Israeli Firm",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-gave-china-assurances-to-win-approval-to-buy-israeli-firm"
+    "title": "Canva Unveils New AI Agent in Bid to Defend Business From OpenAI",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/canva-unveils-new-ai-agent-in-bid-to-defend-business-from-openai"
   },
   {
-    "title": "Nvidia's Teter Surprised by CEO Huang's Non-Answers",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-s-teter-surprised-by-huang-s-non-answers-video"
+    "title": "Uber Leads $125 Million Round in Brazil Bike Rental Firm Mottu",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/uber-leads-125-million-round-in-brazil-bike-rental-firm-mottu"
   },
   {
-    "title": "Tech Stocks Slide as AI Selloff Deepens",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-07/the-close-12-7-2026-video"
+    "title": "Amazon Shoppers Bypass Alexa AI in Favor of ChatGPT, Gemini",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/amazon-shoppers-bypass-alexa-ai-in-favor-of-chatgpt-gemini"
   },
   {
-    "title": "Nvidia Blocked Some Super Micro Deals Over Concerns About Smuggled Chips",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips"
+    "title": "US Says Chinese CEO Acted on Megaspeed Behalf to Divert AI Chips",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips"
   },
   {
-    "title": "BKV Tumbles 36% on Deal to Buy Texas Shale Assets for $2 Billion",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/bkv-to-buy-eagle-ford-shale-assets-from-sm-energy-for-2-billion"
+    "title": "New York Times Sues SpaceX AI Unit for Copyright Violations",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/new-york-times-sues-spacex-s-ai-unit-for-copyright-infringement"
+  },
+  {
+    "title": "Google Debuts Updated AI Model for Generating, Editing Images",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/google-debuts-updated-ai-model-for-generating-editing-images"
+  },
+  {
+    "title": "Megaspeed Executives in Touch With Chinese Spy Agency, NYT Says",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/megaspeed-executives-in-touch-with-chinese-spy-agency-nyt-says"
+  },
+  {
+    "title": "OpenAI Says Canada School Shooter Used Grok, Other Chatbots",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/openai-says-canadian-school-shooter-used-grok-other-ai-chatbots"
+  },
+  {
+    "title": "Meta Says Model Muse Ember Is Now Better at Business Tasks",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/meta-says-model-muse-ember-is-now-better-at-business-tasks"
+  },
+  {
+    "title": "Megaspeed Executives Contacted China's Spy Agency: NYT",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-08/megaspeed-executives-contacted-china-s-spy-agency-nyt-video"
+  },
+  {
+    "title": "Microsoft Seeks Limits on ‘Most Dangerous’ AI Capabilities",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-seeks-legal-limits-on-most-dangerous-ai-capabilities"
+  },
+  {
+    "title": "Microsoft Seeks Government Limits on AI Model Development",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-08/microsoft-seeks-limits-on-ai-model-development-video"
+  },
+  {
+    "title": "US Trade Deficit Widens on Surge in Tech Goods",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-08/us-trade-deficit-widens-on-surge-in-tech-goods-video"
+  },
+  {
+    "title": "Nestle Probes Possible Cyber Attack in New Swiss Incident",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/nestle-investigates-possible-cyber-attack-in-new-swiss-incident"
+  },
+  {
+    "title": "Chevron CEO Wirth on Blue Texas, Permitting Reform, Oil Market",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-08/chevron-ceo-on-blue-texas-permitting-oil-market-video"
+  },
+  {
+    "title": "Canada’s Apartment Rental Vacancies Hit Highest Level Since 1997",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/canada-s-apartment-rental-vacancies-hit-highest-level-since-1997"
+  },
+  {
+    "title": "French Premier Risks No-Confidence Vote to Pass Budget",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/french-premier-bypasses-social-security-bill-vote-risks-ouster"
+  },
+  {
+    "title": "Bessent Lays Out Next Phase of Iran Sanctions Campaign",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-08/bessent-lays-out-next-phase-of-iran-sanctions-campaign-video"
+  },
+  {
+    "title": "Bessent Hints US Moves Spur Iran Retaliation Risk, Gives Warning",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/bessent-hints-us-moves-spur-iran-retaliation-risk-gives-warning"
+  },
+  {
+    "title": "US Trade Deficit Widens as Technology Import Surge Continues",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/us-trade-deficit-widens-as-capital-goods-import-surge-continues"
+  },
+  {
+    "title": "Ireland Dismisses Proposed EU-Wide Digital Tax as Nonstarter",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/ireland-dismisses-proposed-eu-wide-digital-tax-as-nonstarter"
+  },
+  {
+    "title": "Aging Population Set to Deepen Global Debt Squeeze, IIF Says",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/aging-population-set-to-deepen-global-debt-squeeze-iif-says"
+  },
+  {
+    "title": "Europe Faces Competition to Retain BIS Top Job After De Cos",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/europe-faces-competition-to-retain-bis-top-job-after-de-cos"
+  },
+  {
+    "title": "India, US Seek to Wrap Up Trade Talks in Days, Diplomat Says",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/india-us-seek-to-wrap-up-trade-talks-in-days-diplomat-says"
+  },
+  {
+    "title": "US Small Business Optimism Falls to Two-Year Low on Outlook",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/us-small-business-optimism-falls-to-two-year-low-on-glum-outlook"
+  },
+  {
+    "title": "US Labor Productivity Increases at Fastest Pace Since 2020",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/us-labor-productivity-increases-at-fastest-pace-since-2020"
+  },
+  {
+    "title": "Warsh Could Reshape Fed Communications: JPM's Herr",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-08/warsh-could-reshape-fed-communications-jpm-s-herr-video"
+  },
+  {
+    "title": "Canada Trade Surplus Narrows as US Aircraft Exports Fall",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/canada-trade-surplus-narrows-as-us-aircraft-exports-fall"
+  },
+  {
+    "title": "Mauritius Urges Early Talks for Extended US-Africa Trade Deal",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/mauritius-urges-early-talks-for-extended-us-africa-trade-deal"
+  },
+  {
+    "title": "Bank of Canada’s Macklem Seen Hiking Rates to 2.75% With Inflation Above 3%",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/bank-of-canada-s-macklem-seen-hiking-rates-to-2-75-with-inflation-above-3"
+  },
+  {
+    "title": "The US Debate on Raising Tax Rates is Just Getting Started",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-08/the-us-debate-on-raising-tax-rates-is-just-getting-started"
+  },
+  {
+    "title": "EU and China trade relationship",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-08/eu-and-china-trade-relationship"
   },
   {
     "title": "Top Warsh Adviser Takes Helm of Fed’s Anti-Redlining Overhaul",
     "link": "https://www.bloomberg.com/news/articles/2026-12-08/top-warsh-adviser-takes-helm-of-fed-s-anti-redlining-overhaul"
-  },
-  {
-    "title": "US Small Business Optimism Falls to Two-Year Low on Glum Outlook",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/us-small-business-optimism-falls-to-two-year-low-on-glum-outlook"
   },
   {
     "title": "German Production Slumps the Most Since 2024 on Car Woes",
@@ -608,147 +672,43 @@
     "link": "https://www.bloomberg.com/news/articles/2026-12-07/japan-s-economic-contraction-confirmed-on-weak-net-exports"
   },
   {
-    "title": "China’s Lopsided Trade With EU Results in Another Record Surplus",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/china-s-lopsided-trade-with-eu-results-in-another-record-surplus"
+    "title": "A data center trade group set new standards for companies",
+    "link": "https://www.theverge.com/news/1052007/data-center-coalition-standards"
   },
   {
-    "title": "Riksbank IT Chief Eklund Resigns After Graft Probe Launched",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/riksbank-it-chief-eklund-resigns-after-graft-probe-launched"
+    "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+    "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
   },
   {
-    "title": "ECB Hike This Month Would Be Proportionate Response, Lane Says",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/ecb-hike-this-month-would-be-proportionate-response-lane-says"
+    "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+    "link": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs"
   },
   {
-    "title": "South Africa Reviews New US Letter as Duty-Free Access Nears End",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/south-africa-reviews-new-us-letter-as-duty-free-access-nears-end"
+    "title": "Canva’s new AI agent can design across its entire platform",
+    "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
   },
   {
-    "title": "ECB’s Lane Says Mélenchon Debt Cancelation Would Be ‘Disaster’",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/ecb-s-lane-says-melenchon-debt-cancelation-would-be-disaster"
+    "title": "Kai Cenat signs Amazon deal that spans Twitch and Prime Video",
+    "link": "https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal"
   },
   {
-    "title": "Australia’s Worst Housing Slump Since the 1980s Has Further to Fall",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-08/australia-s-housing-downturn-may-get-worse-video"
+    "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+    "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
   },
   {
-    "title": "RBA Holds Key Rate to Gauge Impact of Earlier Tightening",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/rba-holds-key-rate-to-gauge-impact-of-earlier-aggressive-hikes"
+    "title": "The Apple Watch Series 12 has returned to its lowest price to date",
+    "link": "https://www.theverge.com/gadgets/1051670/apple-watch-series-12-magic-mouse-usb-c-deal-sale"
   },
   {
-    "title": "China’s Oil Buildup Keeps Trade Surplus From Topping 2025 Record",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/china-trade-surplus-swells-closer-to-record-despite-import-surge"
+    "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+    "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones"
   },
   {
-    "title": "Myanmar Economy May Expand Just 1% as Civil War, Costs Bite",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/myanmar-s-economy-may-expand-just-1-as-civil-war-costs-bite"
+    "title": "Amazon’s testing delivery robots that will carry packages to your door",
+    "link": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr"
   },
   {
-    "title": "Japan Plans to Tap Entire FX Reserve Surplus for Spending Plans",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/japan-plans-to-tap-entire-fx-reserve-surplus-for-spending-plans"
-  },
-  {
-    "title": "Britons Rein in Spending Ahead of Festive Period, Retailers Say",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-08/britons-rein-in-spending-ahead-of-festive-period-retailers-say"
-  },
-  {
-    "title": "Colombia Inflation Tops Forecasts, Adds Pressure for Rate Hikes",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/colombia-inflation-tops-forecasts-adds-pressure-for-rate-hikes"
-  },
-  {
-    "title": "UK Tories Vow to Scrap Oft-Criticized Tax on Share Purchases",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/uk-tories-vow-to-scrap-oft-criticized-tax-on-share-purchases"
-  },
-  {
-    "title": "De Cos Backed by European Lawmakers to Become ECB President",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/de-cos-backed-by-european-lawmakers-to-become-ecb-president"
-  },
-  {
-    "title": "France’s Lecornu Pledges Student Spending in Budget Endgame",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/france-s-lecornu-pledges-student-spending-in-budget-endgame"
-  },
-  {
-    "title": "New Zealand Set to Resume Raising Rates as Currency Languishes",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/new-zealand-set-to-resume-raising-rates-as-currency-languishes"
-  },
-  {
-    "title": "Why nostalgia and retro tech went mainstream this year",
-    "link": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/"
-  },
-  {
-    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-    "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
-  },
-  {
-    "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-    "link": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/"
-  },
-  {
-    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-    "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
-  },
-  {
-    "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-    "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
-  },
-  {
-    "title": "Here’s how AI is hijacking the drug industry from the inside",
-    "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
-  },
-  {
-    "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-    "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
-  },
-  {
-    "title": "Rethinking governance for AI at scale",
-    "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
-  },
-  {
-    "title": "Building for two complementary modes of AI work",
-    "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
-  },
-  {
-    "title": "The Download: A renewables power couple and encryption alarm bells",
-    "link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/"
-  },
-  {
-    "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
-  },
-  {
-    "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
-    "link": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox"
-  },
-  {
-    "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
-    "link": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike"
-  },
-  {
-    "title": "Here are the first photos from NASA’s new Roman Space Telescope",
-    "link": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
-  },
-  {
-    "title": "The Verge’s 2026 fitness and wellness gift guide",
-    "link": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026"
-  },
-  {
-    "title": "The Verge’s favorite holiday gifts that cost $50 or less",
-    "link": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026"
-  },
-  {
-    "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
-    "link": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update"
-  },
-  {
-    "title": "Amazon’s Echo Time is back down to its Black Friday price",
-    "link": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale"
-  },
-  {
-    "title": "Kindle books are getting author commentaries",
-    "link": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries"
-  },
-  {
-    "title": "The PlayStation 5 is back in stock",
-    "link": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy"
+    "title": "Roblox’s AI game-making tool is rolling out in the US",
+    "link": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us"
   }
 ]
