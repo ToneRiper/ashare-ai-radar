@@ -1,5 +1,9 @@
 [
   {
+    "title": "Investing in San Francisco",
+    "link": "https://openai.com/index/investing-in-san-francisco-housing"
+  },
+  {
     "title": "Honoring human rights defenders",
     "link": "https://openai.com/index/honoring-human-rights-defenders"
   },
@@ -72,12 +76,12 @@
     "link": "https://openai.com/business/customer-stories/godaddy"
   },
   {
-    "title": "Bringing dots to more people in ChatGPT",
-    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
-  },
-  {
     "title": "Momentic builds software tests that adapt as products change",
     "link": "https://openai.com/business/customer-stories/momentic"
+  },
+  {
+    "title": "Bringing dots to more people in ChatGPT",
+    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
   },
   {
     "title": "OpenAI and AWS expand partnership at re:Invent",
@@ -104,20 +108,16 @@
     "link": "https://openai.com/index/searching-for-distant-planets-with-astra"
   },
   {
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
-    "link": "https://openai.com/business/customer-stories/clay-plugins-openai"
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "link": "https://openai.com/business/customer-stories/ifood"
   },
   {
     "title": "How Intentful uses dots to make more time for growth",
     "link": "https://openai.com/business/customer-stories/intentful-dots"
   },
   {
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "link": "https://openai.com/business/customer-stories/ifood"
-  },
-  {
-    "title": "OpenAI and Cisco introduce Shirudo",
-    "link": "https://openai.com/index/introducing-shirudo"
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "link": "https://openai.com/business/customer-stories/clay-plugins-openai"
   },
   {
     "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
@@ -432,6 +432,10 @@
     "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html"
   },
   {
+    "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+    "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
+  },
+  {
     "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
     "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
   },
@@ -508,12 +512,16 @@
     "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
   },
   {
-    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-    "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+    "title": "Broadcom Touts Gains Against Nvidia Chips in AI Outlook",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-09/broadcom-s-forecast-tops-estimates-in-sign-of-further-ai-inroads"
   },
   {
     "title": "Brazil Streaming Tax: Netflix, Amazon, HBO Face Levies in Law Passed by Senate",
     "link": "https://www.bloomberg.com/news/articles/2026-12-10/brazil-streaming-tax-netflix-amazon-hbo-face-levies-in-law-passed-by-senate"
+  },
+  {
+    "title": "Siemens Finalizes Healthineers Spinoff Plan With Tech in Focus",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/siemens-finalizes-healthineers-spinoff-plan-with-tech-in-focus"
   },
   {
     "title": "China tropieza en Brasil en su intento de competir con Starlink de Elon Musk",
@@ -568,10 +576,6 @@
     "link": "https://www.bloomberg.com/news/articles/2026-12-10/cyberattacks-disrupt-17-state-unemployment-portals-ap-says"
   },
   {
-    "title": "Broadcom Touts Gains Against Nvidia Chips in AI Outlook",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-09/broadcom-s-forecast-tops-estimates-in-sign-of-further-ai-inroads"
-  },
-  {
     "title": "Nvidia Warns of ‘Material’ Fines Tied to Taiwan Chip Flows",
     "link": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline"
   },
@@ -586,10 +590,6 @@
   {
     "title": "Nvidia’s Jensen Huang to Face Closed-Door Hearing on China Espionage Concerns",
     "link": "https://www.bloomberg.com/news/newsletters/2026-12-10/nvidia-s-jensen-huang-to-face-closed-door-hearing-on-china-espionage-concerns"
-  },
-  {
-    "title": "Temasek Plans to Add AI Exposure After Stock Selloff",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-09/singapore-s-temasek-plans-to-add-ai-exposure-after-stock-selloff"
   },
   {
     "title": "EU, IMF Aligned on Need for Fiscal Discipline, Dombrovskis Says",
@@ -716,6 +716,10 @@
     "link": "https://www.theverge.com/gadgets/1021917/best-gifts-for-travelers-2026"
   },
   {
+    "title": "Meet the man who designed Anthropic’s wild corporate structure",
+    "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei"
+  },
+  {
     "title": "You can now ask Gemini for Home to remember things you might forget",
     "link": "https://www.theverge.com/tech/1053563/google-gemini-for-home-assistant-remember-saved-info"
   },
@@ -746,9 +750,5 @@
   {
     "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
-  },
-  {
-    "title": "Dune: Part Three ends the trilogy in breathtaking form",
-    "link": "https://www.theverge.com/entertainment/1052942/dune-part-three-review"
   }
 ]
