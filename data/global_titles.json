@@ -116,8 +116,8 @@
     "link": "https://openai.com/index/searching-for-distant-planets-with-astra"
   },
   {
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "link": "https://openai.com/business/customer-stories/ifood"
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "link": "https://openai.com/business/customer-stories/clay-plugins-openai"
   },
   {
     "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
@@ -432,6 +432,14 @@
     "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html"
   },
   {
+    "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+    "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"
+  },
+  {
+    "title": "Nvidia’s stock gives back its Huang bump entirely",
+    "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+  },
+  {
     "title": "It shouldn’t be this easy to launch an online smear campaign",
     "link": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/"
   },
@@ -444,7 +452,7 @@
     "link": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
   },
   {
-    "title": "Rocket Money promised subscription savings. Now it’s paying $27.5M to settle FTC claims",
+    "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
     "link": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/"
   },
   {
@@ -504,92 +512,112 @@
     "link": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/"
   },
   {
-    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-    "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+    "title": "Cyberhackers Target Major Australian Companies",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/cyberhackers-target-major-australian-companies-video"
   },
   {
-    "title": "Uber launches EV charging features to get more drivers to go electric",
-    "link": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/"
+    "title": "China Warns of Possible Retaliation After Nvidia Curbs",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/china-warns-of-possible-retaliation-after-nvidia-curbs-video"
   },
   {
-    "title": "Texas Grid Postpones 18 AI Projects in Abbott-Mandated Audit",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit"
+    "title": "MiniMax Says New AI Model Surprisingly Adept at Cryptography",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/minimax-says-new-ai-model-surprisingly-adept-at-cryptography"
   },
   {
-    "title": "OpenAI Hires Uber’s Georgie Jeffreys as Its Marketing Chief",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/openai-hires-uber-s-georgie-jeffreys-as-its-marketing-chief"
+    "title": "From Binance to Woolworths: Tracking Cyberattacks and Outages",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/from-jpmorgan-to-lg-tracking-global-cyberattacks-and-outages"
   },
   {
-    "title": "Principal Outage Halts Amex, McCormick Retirement Plan Access",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/principal-security-incident-forces-blackouts-at-amex-mccormick"
+    "title": "Surge in Cyberattacks Raises Alarm for South Africa Companies",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/surge-in-cyberattacks-raises-alarm-for-south-africa-companies"
   },
   {
-    "title": "Man’s Atherton Steps Up Japan AI Bets as Fear Drives Others Out",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/man-s-atherton-steps-up-japan-ai-bets-as-fear-drives-others-out"
+    "title": "RBNZ Website Offline to Fix Cybersecurity Vulnerabilities",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/rbnz-website-offline-due-to-potential-cybersecurity-threat"
   },
   {
-    "title": "Diplo: Music’s Funnel of Distribution Is So Small Right Now",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-10/diplo-music-s-funnel-of-distribution-is-small-right-now-video"
+    "title": "SMBC Mulls $1 Billion SRT to Hedge Asian Infrastructure, AI Risk",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/smbc-mulls-1-billion-srt-to-hedge-asian-infrastructure-ai-risk"
   },
   {
-    "title": "Bing Gordon on the Gamification of Everything",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-04/bing-gordon-on-the-gamification-of-everything-video"
+    "title": "Nvidia Chip Prices Jump in China Black Market After US Curbs",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-chip-prices-jump-30-in-china-black-market-after-us-curbs"
   },
   {
-    "title": "RBNZ Urges People to Consider Second Bank Account on Cyber Risks",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/rbnz-urges-people-to-consider-second-bank-account-on-cyber-risks"
-  },
-  {
-    "title": "Woolworths Hack Erases $2.3 Billion in Value as Crisis Drags On",
+    "title": "Australia Cyberassault Worsens as Woolworths Crisis Persists",
     "link": "https://www.bloomberg.com/news/articles/2026-12-10/woolworths-hack-erases-2-3-billion-in-value-as-crisis-drags-on"
   },
   {
-    "title": "Huang Apology Fails to Sway Lawmakers Who Say He Acted Too Late",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-s-huang-to-be-pressed-by-congress-on-chinese-spying-risks"
+    "title": "Spyware Found on Thai Opposition Leader’s Phone, Researchers Say",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/spyware-found-on-thai-opposition-leader-s-phone-researchers-say"
   },
   {
-    "title": "TikTok Halted in Texas From Promoting App for 13 Year Olds",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/tiktok-face-likely-texas-ban-on-promoting-app-for-13-year-olds"
+    "title": "US Firms Face Higher Costs as New Rules Hike H-1B Workers’ Wages",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/us-firms-face-higher-costs-as-new-rules-hike-h-1b-workers-wages"
   },
   {
-    "title": "Sebastian Mallaby on AI Development, Safety Concerns",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-10/sebastian-mallaby-on-ai-development-safety-concerns-video"
-  },
-  {
-    "title": "Fmr. Intel CLO on What Boards Can Learn From Nvidia",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-10/fmr-intel-clo-on-what-boards-can-learn-from-nvidia-video"
-  },
-  {
-    "title": "Toronto Lawmakers Vote to Ban Certain Data Centers for a Year",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/toronto-lawmakers-vote-to-ban-certain-data-centers-for-a-year"
-  },
-  {
-    "title": "China’s Strategy in the Race for AI Chip Supremacy",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/china-s-strategy-in-the-race-for-ai-chip-supremacy"
-  },
-  {
-    "title": "Big Take: Nvidia 10-Q Filing Flags New Risks",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-10/big-take-nvidia-10-q-filing-flags-new-risks-video"
-  },
-  {
-    "title": "Oaktree’s Milwood Hobbs on 2027 Credit Outlook",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-10/oaktree-s-milwood-hobbs-on-2027-credit-outlook-video"
-  },
-  {
-    "title": "Ellison Defends Oracle’s $27 Billion VA Health Records Contract Before Congress",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/oracle-s-ellison-defends-costly-us-contract-for-health-records"
+    "title": "Texas Grid’s Delay of 18 Projects Risks Adding to AI Fears",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit"
   },
   {
     "title": "Australia’s NSW to Make Data Centers Bring Renewable Power, Pay Grid Costs",
     "link": "https://www.bloomberg.com/news/articles/2026-12-10/australia-s-nsw-to-make-data-centers-bring-renewable-power-pay-grid-costs"
   },
   {
-    "title": "Jensen Huang Faces House Intelligence Committee, Nvidia Files 10-Q",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/jensen-huang-faces-house-intelligence-committee-nvidia-files-10-q"
+    "title": "Budding Protests Risk India’s Shot at Being AI Data Center Giant",
+    "link": "https://www.bloomberg.com/news/features/2026-12-11/budding-protests-risk-india-s-shot-at-being-ai-data-center-giant"
   },
   {
-    "title": "Google’s New Smart Glasses Are Worthy Rival to Meta’s Ray-Bans",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-10/google-s-new-smart-glasses-are-worthy-rival-to-meta-s-video"
+    "title": "China Elevates Jobs and AI Risks in 2027 Policy Agenda",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/china-elevates-jobs-and-ai-risks-in-2027-policy-agenda-video"
+  },
+  {
+    "title": "Huang Is Turning Nvidia Into World’s Gatekeeper of AI Computing",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership"
+  },
+  {
+    "title": "RBA Note Warns of AI Spillover as US Rout Hits Australian Stocks",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/rba-note-warns-of-ai-spillover-as-us-rout-hits-australian-stocks"
+  },
+  {
+    "title": "TikTok Appeals Judge’s Ruling Barring Safe-for-13 App Rating",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/tiktok-face-likely-texas-ban-on-promoting-app-for-13-year-olds"
+  },
+  {
+    "title": "Deutsche Asset Management Fund Hunts Overlooked AI Trade Names",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/deutsche-asset-management-fund-hunts-overlooked-ai-trade-names"
+  },
+  {
+    "title": "BAE Lands $5 Billion Contract to Support UK Typhoon Fighters",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/bae-lands-3-85-billion-contract-to-support-uk-typhoon-fighters"
+  },
+  {
+    "title": "Margaret MacMillan on the Post-1945 Global Order",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/margaret-macmillan-on-the-post-1945-global-order"
+  },
+  {
+    "title": "Economists Extend ECB Hike Predictions Into 2027 on Price Risks",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/economists-extend-ecb-hike-predictions-into-2027-on-price-risks"
+  },
+  {
+    "title": "UK Bosses Bring Forward Lay-Off Plans Before New Rules Start",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/uk-bosses-bring-forward-lay-off-plans-before-new-rules-start"
+  },
+  {
+    "title": "BOJ Releases Wage Survey Results That Support Further Rate Hikes",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/boj-releases-wage-survey-results-that-support-further-rate-hikes"
+  },
+  {
+    "title": "Japan’s Top Officials Warn Speculators After Yen Slips Past 161",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/japan-s-mimura-warns-excessive-currency-moves-will-be-corrected"
+  },
+  {
+    "title": "Dollar Set for Longest Weekly Run Since Trump 2024 Election Win",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/dollar-set-for-longest-weekly-run-since-trump-2024-election-win"
+  },
+  {
+    "title": "Australia Unveils $8.5 Billion of Savings to Fight Inflation",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/australia-unveils-8-5-billion-in-budget-cuts-to-fight-inflation"
   },
   {
     "title": "Fed, ECB, BOE Consider Rate Hikes to Counter Inflation, Supply Shocks",
@@ -602,10 +630,6 @@
   {
     "title": "Ukraine Central Banker Resigns Citing Tension With Zelenskyy",
     "link": "https://www.bloomberg.com/news/articles/2026-12-10/ukrainian-central-banker-resigns-citing-tension-with-zelenskyy"
-  },
-  {
-    "title": "Australia Unveils $8.5 Billion in Budget Cuts to Fight Inflation",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/australia-unveils-8-5-billion-in-budget-cuts-to-fight-inflation"
   },
   {
     "title": "Japan Wary of Being Hit by EU Protectionism That Targets China",
@@ -648,30 +672,6 @@
     "link": "https://www.bloomberg.com/news/videos/2026-12-10/bloomberg-brief-12-10-2026-video"
   },
   {
-    "title": "India Offers to Scrap Tariffs on Some Canadian Auto Parts",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/india-offers-to-scrap-tariffs-on-some-canadian-auto-parts"
-  },
-  {
-    "title": "US CPI Report November 2026: Live News on Inflation, Consumer Price Index",
-    "link": "https://www.bloomberg.com/news/live-blog/2026-12-10/us-cpi-report-for-november-live-updates"
-  },
-  {
-    "title": "Egypt Vies With Fresh Iran War Price Shock That Forces Fuel Hike",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/egypt-inflation-quickens-for-first-time-since-july-on-war-impact"
-  },
-  {
-    "title": "25 years of China at the WTO",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-10/25-years-of-china-at-the-wto"
-  },
-  {
-    "title": "Warsh Pitches Fed’s Interest-Rate Move as a Hike for Main Street",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-10/warsh-pitches-fed-s-interest-rate-move-as-a-hike-for-main-street"
-  },
-  {
-    "title": "ECB Staff Ask If Lagarde Disclosed Talks Over Her Switch to WEF",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/ecb-staff-ask-if-lagarde-disclosed-talks-over-her-switch-to-wef"
-  },
-  {
     "title": "The Download: An AI doomsday forecast and the end of gas stations",
     "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/"
   },
@@ -712,6 +712,22 @@
     "link": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/"
   },
   {
+    "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
+    "link": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards"
+  },
+  {
+    "title": "Fallout season 3 streams in the summer",
+    "link": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video"
+  },
+  {
+    "title": "The next BioShock is a new shooter called Memento Mori",
+    "link": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake"
+  },
+  {
+    "title": "The Game Awards 2026: All the biggest news and trailers",
+    "link": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements"
+  },
+  {
     "title": "The Odyssey 4K Blu-ray is supposed to look that way",
     "link": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice"
   },
@@ -734,21 +750,5 @@
   {
     "title": "Google’s new Gemini transcription models are built right into the app",
     "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
-  },
-  {
-    "title": "The Verge’s 2026 holiday gift guide for moms",
-    "link": "https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026"
-  },
-  {
-    "title": "Microsoft’s 25th anniversary Xbox Series X is available by invite again",
-    "link": "https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability"
-  },
-  {
-    "title": "Cryptography for normies",
-    "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"
-  },
-  {
-    "title": "Sony’s XM4C headphones are cheaper now than they were on Black Friday",
-    "link": "https://www.theverge.com/gadgets/1053471/sony-wh-1000xm4c-noise-canceling-headphones-deal-sale"
   }
 ]
