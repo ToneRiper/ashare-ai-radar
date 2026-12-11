@@ -1,5 +1,13 @@
 [
   {
+    "title": "Introducing GPT‑6.3 Astra",
+    "link": "https://openai.com/index/introducing-gpt-6-3-astra"
+  },
+  {
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+  },
+  {
     "title": "Investing in San Francisco",
     "link": "https://openai.com/index/investing-in-san-francisco-housing"
   },
@@ -112,14 +120,6 @@
     "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
   },
   {
-    "title": "Searching for distant planets with Astra",
-    "link": "https://openai.com/index/searching-for-distant-planets-with-astra"
-  },
-  {
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
-    "link": "https://openai.com/business/customer-stories/clay-plugins-openai"
-  },
-  {
     "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
     "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/"
   },
@@ -190,6 +190,10 @@
   {
     "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
     "link": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/"
+  },
+  {
+    "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+    "link": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html"
   },
   {
     "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
@@ -306,10 +310,6 @@
   {
     "title": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
     "link": "https://www.cnbc.com/2026/12/01/sara-brenner-acting-fda-commissioner-rkf-jr.html"
-  },
-  {
-    "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
-    "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html"
   },
   {
     "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
@@ -432,6 +432,18 @@
     "link": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html"
   },
   {
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+  },
+  {
+    "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+    "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
+  },
+  {
+    "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
+    "link": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/"
+  },
+  {
     "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
     "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
   },
@@ -460,8 +472,8 @@
     "link": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/"
   },
   {
-    "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
-    "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/"
+    "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
+    "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/"
   },
   {
     "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
@@ -500,100 +512,112 @@
     "link": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/"
   },
   {
-    "title": "Instinct brings its AI agent to Google Messages with RCS support",
-    "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+    "title": "For Texas Data Centers, Saving Water Means Using More Power",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/for-texas-data-centers-saving-water-means-using-more-power"
   },
   {
-    "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
-    "link": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/"
+    "title": "Texas Survey Identifies $167 Billion of On-Site Power Projects",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/texas-survey-identifies-167-billion-of-on-site-power-projects"
   },
   {
-    "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-    "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
-  },
-  {
-    "title": "Must Fix Security Issues to Reinvigorate AI Trade, Says Ted Mortonson",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-11/must-fix-ai-security-issues-says-ted-mortonson-video"
-  },
-  {
-    "title": "Magnum Ice Cream Rises on Takeover Interest; RH Tumbles on Revenue Miss | Stock Movers",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-11/magnum-ice-cream-takeover-interest-rh-revenue-miss-video"
-  },
-  {
-    "title": "GameStop (GME) Drops 14% After Filing to Offer 600 Million New Shares",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/gamestop-shares-plummet-on-plans-to-offer-600-million-shares"
-  },
-  {
-    "title": "How Investing in India's Tech Space Has Changed",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-11/how-investing-in-india-s-tech-space-has-changed-video"
-  },
-  {
-    "title": "Huang’s New Chip Controls Turn Nvidia Into World’s AI Gatekeeper",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership"
-  },
-  {
-    "title": "Bill Gates Criticizes ‘Unusual’ Trump Push to Reinstate Huang",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/bill-gates-criticizes-unusual-trump-push-to-reinstate-huang"
-  },
-  {
-    "title": "Goldman May Hire Fewer Junior Bankers Due to AI",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-11/goldman-may-hire-fewer-junior-bankers-due-to-ai-video"
+    "title": "AI Stocks Rebound as Oil Prices Retreat",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/the-close-12-11-2026-video"
   },
   {
     "title": "Principal Cyberattack Causes 401(k) Blackout at Amex, Others",
     "link": "https://www.bloomberg.com/news/articles/2026-12-10/principal-security-incident-forces-blackouts-at-amex-mccormick"
   },
   {
-    "title": "Britain Seeks to Broker AI Accord Between US and China",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/britain-seeks-to-broker-new-year-ai-accord-between-us-and-china"
+    "title": "Oklo CEO and Deep Isolation CEO on Nuclear Waste Partnership",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/oklo-deep-isolation-ceo-s-on-nuclear-waste-partnership-video"
+  },
+  {
+    "title": "Chanos Talks Nvidia, AI, & PE; Wealth Tax",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-money-12-11-2026-video"
+  },
+  {
+    "title": "Former Sec Chair Warns of AI Bubble: Masters in Business with Gary Gensler",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/masters-in-business-with-gary-gensler-video"
+  },
+  {
+    "title": "Christie’s CEO Brennan on $8.5B Haul in 2026",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/christie-s-ceo-brennan-on-8-5b-haul-in-2026-video"
+  },
+  {
+    "title": "Trump Signs Memo to Boost Use of AI to Protect Federal Networks",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks"
+  },
+  {
+    "title": "Maryland Declares Emergency After Cyberattacks Hit States",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/maryland-declares-emergency-after-cybersecurity-attack-on-states"
+  },
+  {
+    "title": "AI Boom to Fuel $1.9 Trillion in Debt Through 2029, KBRA Says",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/kbra-ai-boom-to-fuel-1-9-trillion-in-debt-through-2029-video"
+  },
+  {
+    "title": "Chanos Talks Nvidia, Tech, PE, Value of Short-Selling",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/chanos-talks-nvidia-tech-pe-value-of-short-selling-video"
+  },
+  {
+    "title": "Power On: Amazon’s Bet on Humanoid Robots",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/power-on-amazon-s-bet-on-humanoid-robots"
+  },
+  {
+    "title": "US to Impose Export Curbs on Technology in Quantum Computing",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing"
   },
   {
     "title": "Most Data Centers Planned for Texas Don’t Yet Have Customers",
     "link": "https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers"
   },
   {
-    "title": "AI Selloff Creating a Buying Opportunity, Says Voya’s Reinhard",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-11/ai-selloff-creating-a-buying-opportunity-reinhard-says-video"
+    "title": "Power On: Amazon’s Panos Panay on Plans to Take Alexa Mobile",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/power-on-amazon-s-panay-on-plans-for-a-mobile-alexa-video"
   },
   {
-    "title": "Blackstone-Backed Rowan Plans $1.25 Billion Data Center ABS",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/blackstone-backed-rowan-plans-1-25-billion-abs-for-data-center"
+    "title": "Access to Huang's Devices a 'Delicate Legal Balance,' Says Harding",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/access-to-nvidia-devices-a-delicate-issue-harding-video"
   },
   {
-    "title": "Companies to Deploy AI at Scale in 2027: Randstad CEO",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-11/companies-to-deploy-ai-at-scale-in-2027-randstad-ceo-video"
+    "title": "Thoma Bravo’s ConnectWise Ups Rate on $1.2 Billion Software Loan",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/thoma-bravo-s-connectwise-ups-rate-on-1-2-billion-software-loan"
   },
   {
-    "title": "Europe's Autonomous Seas | Bloomberg Tech Europe",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-11/europe-s-autonomous-seas-bloomberg-tech-europe-video"
+    "title": "Nvidia Tightens Chip Controls, AI Safety Warnings Grow",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-tech-12-11-2026-video"
   },
   {
-    "title": "Nvidia Shares Close to Wiping Bounce From Huang’s Return",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-11/nvidia-shares-close-to-wiping-bounce-from-huang-s-return-video"
+    "title": "Microsoft AI Chief Warns of Deceptive AI, Calls for Tougher Rules",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/microsoft-ai-chief-warns-of-deceptive-ai-video"
   },
   {
-    "title": "AI Trade Now Favors Frontier Models, Polar Capital’s Evans Says",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/ai-trade-now-favors-frontier-models-polar-capital-s-evans-says"
+    "title": "Chanel CEO on Empowering Women and Girls Worldwide",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/chanel-ceo-on-empowering-women-and-girls-worldwide-video"
   },
   {
-    "title": "Porn Sites Prove Hard to Pin Down for European Regulators",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-11/porn-sites-prove-hard-to-pin-down-for-european-regulators"
+    "title": "US Treasury Helps Venezuela Pay About $3 Billion in IDB Debt",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/us-treasury-helps-venezuela-pay-nearly-3-billion-in-idb-debt"
   },
   {
-    "title": "Jane Street Backs Data Center Cooling Firm Karman Industries in New Round",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/jane-street-backs-data-center-cooling-firm-karman-industries-in-new-round"
-  },
-  {
-    "title": "Earnings Estimates ‘Far Too High’ for 2027, 2028, Says NewEdge Wealth CIO Dawson",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-11/earnings-estimates-far-too-high-for-2027-2028-dawson-video"
-  },
-  {
-    "title": "China Drafts AI Rules Barring Humanoid Robots From Forming Emotional Bonds",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-11/china-drafts-ai-rules-barring-humanoid-robots-from-forming-emotional-bonds"
-  },
-  {
-    "title": "Dollar Set for Best Weekly Run Since Trump 2024 Election Win",
+    "title": "Dollar Notches Best Weekly Run Since Trump 2024 Election Win",
     "link": "https://www.bloomberg.com/news/articles/2026-12-11/dollar-set-for-longest-weekly-run-since-trump-2024-election-win"
+  },
+  {
+    "title": "Fed’s Waller Says He Read Trump’s Email and Then Deleted It",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/fed-s-waller-says-he-read-trump-s-email-deleted-it"
+  },
+  {
+    "title": "NYC Lawmakers Project $7.5 Billion in Additional Tax Revenue",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/nyc-lawmakers-say-mamdani-underestimates-revenue-by-7-5-billion"
+  },
+  {
+    "title": "Fed to Host Financial Stability Conference on May 21, Cook Says",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/fed-to-host-financial-stability-conference-on-may-21-cook-says"
+  },
+  {
+    "title": "Fed’s Goolsbee Sees Risk Officials Are Behind on Inflation",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/fed-s-goolsbee-sees-risk-officials-are-behind-on-inflation"
   },
   {
     "title": "Lula Weighs Tougher Approach to Trump Over Stalled Trade Talks",
@@ -648,28 +672,8 @@
     "link": "https://www.bloomberg.com/news/videos/2026-12-11/putin-says-russia-wants-to-capture-more-of-ukraine-video"
   },
   {
-    "title": "Economists Extend ECB Hike Predictions Into 2027 on Price Risks",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/economists-extend-ecb-hike-predictions-into-2027-on-price-risks"
-  },
-  {
-    "title": "UK Bosses Bring Forward Lay-Off Plans Before New Rules Start",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/uk-bosses-bring-forward-lay-off-plans-before-new-rules-start"
-  },
-  {
-    "title": "Aging Australia Can’t Return to Spending of Past, Chalmers Says",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/aging-australia-can-t-return-to-spending-of-past-chalmers-says"
-  },
-  {
-    "title": "BOJ Releases Wage Survey Results That Support Further Rate Hikes",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/boj-releases-wage-survey-results-that-support-further-rate-hikes"
-  },
-  {
-    "title": "Japan’s Top Officials Warn Speculators After Yen Slips Past 161",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/japan-s-mimura-warns-excessive-currency-moves-will-be-corrected"
-  },
-  {
-    "title": "Australia Unveils $8.5 Billion of Savings to Fight Inflation",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-10/australia-unveils-8-5-billion-in-budget-cuts-to-fight-inflation"
+    "title": "Why dim software factories are the way forward",
+    "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
   },
   {
     "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
@@ -708,47 +712,43 @@
     "link": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/"
   },
   {
-    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-    "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
   },
   {
-    "title": "The Alexa Photo Frame is a great gift now that it’s nearly 50 percent off",
-    "link": "https://www.theverge.com/gadgets/1054043/amazon-alexa-photo-frame-govee-floor-lamp-3-deal-sale"
+    "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+    "link": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy"
   },
   {
-    "title": "Marvel’s Wolverine for PS5 is half off for the next several hours",
-    "link": "https://www.theverge.com/gadgets/1054737/marvel-wolverine-playstation-5-deal-sale"
+    "title": "Matic is making a robot with arms",
+    "link": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser"
   },
   {
-    "title": "Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue",
-    "link": "https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam"
+    "title": "The Verge’s 2026 holiday gift guide",
+    "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
   },
   {
-    "title": "The minimalist phones are starting to figure it out",
-    "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore"
+    "title": "Resident Evil Requiem is half off for the first time for a few more hours",
+    "link": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox"
   },
   {
-    "title": "Android Auto’s big redesign is starting to roll out",
-    "link": "https://www.theverge.com/tech/1054724/android-auto-redesign-beta"
+    "title": "Harley-Davidson&#8217;s electric motorcycle spin-off LiveWire filed for bankruptcy",
+    "link": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy"
   },
   {
-    "title": "Everything looks like GTA VI now",
-    "link": "https://www.theverge.com/entertainment/1054067/gta-6-real-world"
+    "title": "Amazon’s newest Kindles just received their first big discount",
+    "link": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale"
   },
   {
-    "title": "Meta’s Muse Charm is a little too cute",
-    "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review"
+    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
   },
   {
-    "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-    "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+    "title": "This is Microsoft’s new Windows 11 wallpaper",
+    "link": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper"
   },
   {
-    "title": "2026 was a year for the film nerds",
-    "link": "https://www.theverge.com/entertainment/1048359/film-2026"
-  },
-  {
-    "title": "After outcry, Chamberlain decides it doesn’t own your data",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
+    "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
+    "link": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google"
   }
 ]
