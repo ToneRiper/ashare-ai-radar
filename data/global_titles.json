@@ -312,6 +312,10 @@
     "link": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html"
   },
   {
+    "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+    "link": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html"
+  },
+  {
     "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
     "link": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html"
   },
@@ -428,15 +432,11 @@
     "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html"
   },
   {
-    "title": "North Korea’s Kim Jong Un holds talks with China’s Xi in historic state visit",
-    "link": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html"
-  },
-  {
     "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
     "link": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"
   },
   {
-    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
     "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
   },
   {
@@ -512,6 +512,74 @@
     "link": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/"
   },
   {
+    "title": "Meta Fined €275 Million by French Watchdog Over Ad Verification",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/meta-fined-275-million-by-french-watchdog-over-ad-verification"
+  },
+  {
+    "title": "Alleged Nvidia Chip Smuggler Resigns Following US Charges",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/chinese-executive-resigns-after-us-accusations-of-chip-smuggling"
+  },
+  {
+    "title": "JPMorgan's Ward Says Some Tech Derating Has Gone Too Far",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-15/jpmorgan-s-ward-says-some-tech-derating-has-gone-too-far-video"
+  },
+  {
+    "title": "Alibaba Exec’s Firm Was a Client of Alleged Nvidia Smuggler",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/alibaba-executive-firm-client-alleged-nvidia-smuggler-megaspeed-alice-huang-shuwei-sam-shao"
+  },
+  {
+    "title": "China Exec Charged by US Sold Underwear Before Chips",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-10/china-executive-charged-by-us-sold-underwear-before-nvidia-chips"
+  },
+  {
+    "title": "Nvidia Said to Give Amazon Buy Now, Pay Later Chips Deal",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-15/nvidia-said-to-give-amazon-buy-now-pay-later-chips-deal-video"
+  },
+  {
+    "title": "AI Boom Turns the US Currency Into ‘Technodollar’ With New Risks",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-14/ai-boom-turns-the-us-currency-into-technodollar-with-new-risks"
+  },
+  {
+    "title": "Alibaba Exec’s Firm Was Alleged Nvidia Smuggler's Client",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-15/alibaba-exec-s-firm-was-alleged-nvidia-smuggler-s-client-video"
+  },
+  {
+    "title": "Nvidia Lets Amazon Delay AI Chip Payments for Up to a Year, FT Reports",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says"
+  },
+  {
+    "title": "Oracle’s Cloud Revenue Doubles",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-15/oracle-s-cloud-revenue-doubles-video"
+  },
+  {
+    "title": "Santander Seeks Full Brazil Unit Control in Effort to Fix It",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/santander-ana-botin-seeks-full-brazil-unit-control-in-effort-to-fix-it"
+  },
+  {
+    "title": "US Satellite Firm Denies China Military Link After Taiwan Claims",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/us-satellite-navigation-firm-china-military-link-taiwan-claims-geospatial-security"
+  },
+  {
+    "title": "Tech VCs Create Lobby Firm to Bolster Startups’ Influence in EU",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/tech-vcs-create-lobby-firm-to-bolster-startups-influence-in-eu"
+  },
+  {
+    "title": "Rakuten’s Credit Risk Jumps the Most Among Major Japanese Firms",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/rakuten-s-credit-risk-jumps-the-most-among-major-japanese-firms"
+  },
+  {
+    "title": "OpenAI Taps Chinese Ad Firms to Boost Revenue Ahead of IPO",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo"
+  },
+  {
+    "title": "Australia Hit by Wave of Cyberattacks",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-15/australia-hit-by-wave-of-cyberattacks-video"
+  },
+  {
+    "title": "Burnham Urges Trump, Xi to Embrace ‘AI for Good’ Approach",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-14/burnham-courts-xi-ai-bosses-in-delicate-bid-for-safety-accord"
+  },
+  {
     "title": "OpenAI Vows to Help Australia’s Defenses as Cyberattacks Drag On",
     "link": "https://www.bloomberg.com/news/articles/2026-12-15/openai-vows-to-help-australia-s-defenses-as-cyberattacks-drag-on"
   },
@@ -524,152 +592,88 @@
     "link": "https://www.bloomberg.com/news/articles/2026-12-15/smartnews-drops-on-tokyo-debut-after-its-ipo-cuts-80-valuation"
   },
   {
-    "title": "Burnham Urges Trump, Xi to Embrace ‘AI for Good’ Approach",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/burnham-courts-xi-ai-bosses-in-delicate-bid-for-safety-accord"
+    "title": "German Investor Outlook Hits Lowest Since June as Reforms Stall",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/german-investor-outlook-hits-lowest-since-june-as-reforms-stall"
   },
   {
-    "title": "OpenAI’s Skydive Brings Mac Voice Control, Privacy Risks",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-15/openai-s-skydive-brings-mac-voice-control-privacy-risks-video"
+    "title": "South Africa Rate-Hike Bets Cut After Mixed Inflation Data",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/south-african-inflation-expectations-fall-supporting-rate-hold"
   },
   {
-    "title": "Oracle’s Cloud Revenue Doubles While Delivery Concerns Persist",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-reports-revenue-that-tops-estimates-on-cloud-demand"
-  },
-  {
-    "title": "Europe Looks to China’s Xi to Manage Global AI Risks Together",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/leaders-sound-alarm-on-ai-at-g20-dancing-around-trump-s-rebrand"
-  },
-  {
-    "title": "AI Boom Turns the US Currency Into ‘Technodollar’ With New Risks",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/ai-boom-turns-the-us-currency-into-technodollar-with-new-risks"
-  },
-  {
-    "title": "Stocks Slide as AI Concerns & Fed Rate Hikes Weigh on Markets",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-14/the-close-12-14-2026-video"
-  },
-  {
-    "title": "Trump Media Shareholders Approve Nuclear Fusion Deal",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/trump-media-shareholders-approve-merger-with-nuclear-fusion-firm"
-  },
-  {
-    "title": "2027 Is the Year of Shopping Centers: Clarion’s Pristaw",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-14/2027-is-the-year-of-shopping-centers-clarion-s-pristaw-video"
-  },
-  {
-    "title": "Zscaler CEO Chaudhry on Crowdstrike Deal",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-14/zscaler-ceo-chaudhry-on-crowdstrike-deal-video"
-  },
-  {
-    "title": "Oracle Credit Risk Gauge Eases After Revenue Tops Estimates",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-credit-risk-gauge-eases-after-revenue-tops-estimates"
-  },
-  {
-    "title": "US Backs $3.5 Billion AI Push in Argentina’s Vast Shale Region",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/us-backs-3-5-billion-ai-push-in-argentina-s-vast-shale-region"
-  },
-  {
-    "title": "Oracle Reports Revenue That Tops Estimates on Cloud Demand",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-14/oracle-posts-revenue-that-tops-estimates-on-cloud-demand-video"
-  },
-  {
-    "title": "Anthropic’s Arrival Comes With New Leveraged ETFs",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-14/anthropic-s-arrival-comes-with-new-leveraged-etfs-video"
-  },
-  {
-    "title": "OpenAI Will Let Users Control Computers by Voice at Human Speed",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-14/openai-will-let-users-control-computers-by-voice-at-human-speed"
-  },
-  {
-    "title": "US Stocks Slide as Bank Shares Tumble on Worries Over Economy",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/us-stocks-set-to-rebound-as-investors-brace-for-oracle-earnings"
-  },
-  {
-    "title": "Cloudflare Signs $8.6 Billion Computing Deal With Top AI Lab",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab"
-  },
-  {
-    "title": "Christie’s CEO Brennan on $8.5B Haul in 2026",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-11/christie-s-ceo-brennan-on-8-5b-haul-in-2026-video"
-  },
-  {
-    "title": "China’s Economy Disappoints Again in Sign Slowdown Is Spreading",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/china-s-industrial-output-unexpectedly-slows-as-growth-woes-bite"
-  },
-  {
-    "title": "Zambia Wins $1.43 Billion IMF Deal With Vow of Fiscal Discipline",
+    "title": "Zambia Wins $1.43 Billion IMF Deal With Vow to Curb Spending",
     "link": "https://www.bloomberg.com/news/articles/2026-12-15/zambia-wins-1-43-billion-imf-deal-with-vow-of-fiscal-discipline"
   },
   {
-    "title": "Australian Regulators Urge Firms to Prioritize Cyber Resilience",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/australian-regulators-urge-firms-to-prioritize-cyber-resilience"
+    "title": "Thailand Shelves VAT Hike With Narrower Budget Deficit in Sight",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/thailand-shelves-vat-hike-with-narrower-budget-deficit-in-sight"
   },
   {
-    "title": "Japan’s Takaichi Conveys Concerns to EU Over Pending IAA Law",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/japan-s-takaichi-conveys-concerns-to-eu-over-pending-iaa-law"
+    "title": "India Says $500 Billion US Imports an Intention, Not Pledge",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/india-commerce-minister-piyush-goyal-us-purchases-intention-not-pledge"
   },
   {
-    "title": "US, India Sign Trade Deal But Offer Scant Details",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-15/us-india-sign-trade-deal-but-offer-scant-details-video"
+    "title": "Pharma, Jewelry Exporters Seen Gaining From India, US Trade Deal",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/pharma-jewelry-exporters-seen-gaining-from-india-us-trade-deal"
   },
   {
-    "title": "Singapore Dollar Falls to One-Year Low on Dovish MAS Views",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/singapore-dollar-falls-to-one-year-low-on-dovish-mas-views"
+    "title": "UK Jobless Rate Edges Up and Wages Slow Before BOE Decision",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/uk-jobless-rate-rises-wages-slow-before-boe-rates-decision"
   },
   {
-    "title": "Australia’s Consumer Confidence Regains Some Ground on RBA Pause",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/australia-s-consumer-confidence-regains-some-ground-on-rba-pause"
+    "title": "Japan Seeks to Fund Defense Buildup Through Spending Reforms",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/japan-sanae-takaichi-doge-fund-defense-buildup-spending-reforms"
   },
   {
-    "title": "China Moves to Spur Consumption With Major Tax Overhaul Plan",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/china-unveils-major-tax-reform-plan-in-move-to-spur-consumption"
+    "title": "Thailand to Charge Foreign Tourists $13 Despite Falling Arrivals",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/thailand-to-charge-foreign-tourists-13-despite-falling-arrivals"
   },
   {
-    "title": "BOJ Set to Cap Historic Year of Rate Hikes With More to Come",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/boj-set-to-cap-historic-year-of-rate-hikes-with-more-to-come"
+    "title": "Angola Fails to Maximize Oil Boon With Vote Looming, Citi Says",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/angola-fails-to-maximize-oil-boon-with-vote-looming-citi-says"
   },
   {
-    "title": "Los ocho riesgos para la economía global en 2027",
-    "link": "https://www.bloomberg.com/news/features/2026-12-14/los-ocho-riesgos-para-la-economia-global-en-2027"
+    "title": "South African Investment Hurt by Public Debt, Central Bank Says",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/south-african-investment-public-debt-central-bank-fiscal-economic-growth"
   },
   {
-    "title": "IMF Unlocks $35.7 Million for Rwanda, Urges Further Tightening",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/imf-unlocks-35-7-million-for-rwanda-urges-further-tightening"
+    "title": "China’s Economy Disappoints Again in November",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-15/china-s-economy-disappoints-again-in-november-video"
   },
   {
-    "title": "Goldman Sachs Cuts 2027 US Growth Forecast After Market Wobbles",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/goldman-sachs-cuts-2027-us-growth-forecast-after-market-wobbles"
+    "title": "Hungary Set to Hold Rates as Global Risks Temper Calls for Cuts",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/hungary-central-bank-interest-rates-global-risks-cuts"
   },
   {
-    "title": "ECB Picks Bird-and-River Design for New Euro-Area Banknotes",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/ecb-picks-bird-and-river-design-for-new-euro-area-banknotes"
+    "title": "BOK Warns Late Response to Inflation Could Raise Economic Costs",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/bok-bank-korea-inflation-could-raise-economic-costs-interest-rate"
   },
   {
-    "title": "G20 Leaders Gather for Family Photo in Florida",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-14/g20-leaders-gather-for-family-photo-in-florida-video"
+    "title": "China’s Slowdown Spreads Across Economy as Factory Output Cools",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/china-s-industrial-output-unexpectedly-slows-as-growth-woes-bite"
   },
   {
-    "title": "Trump’s SALT Cap Boost Most Benefits Americans Earning $250,000 to $500,000",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/trump-tax-law-salt-cap-boost-s-biggest-winners-made-250-000-to-500-000"
+    "title": "Singapore Home Sales Fall in Retreat From Year-High Purchases",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/singapore-home-sales-fall-in-retreat-from-year-high-purchases"
   },
   {
-    "title": "ECB Endorses De Cos to Take Over From Lagarde as President",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/ecb-endorses-de-cos-to-take-over-from-lagarde-as-president"
-  },
-  {
-    "title": "Indian Inflation, Record Trade Deficit Keep RBI Under Pressure",
+    "title": "Indian Inflation, Record Trade Gap Keep RBI Under Pressure",
     "link": "https://www.bloomberg.com/news/articles/2026-12-14/indian-inflation-record-trade-deficit-keep-rbi-under-pressure"
   },
   {
-    "title": "Loonie Hits Lowest in 21 Months as Canada Inflation Decelerates",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/canada-inflation-decelerates-to-2-4-as-gasoline-prices-fall"
+    "title": "Thailand Courts Locals With $3 Deals to Counter Tourism Slump",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/thailand-courts-locals-with-3-deals-to-counter-tourism-slump"
   },
   {
-    "title": "China Pledges Bigger Fiscal Spending in 2027 to Backstop Growth",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/china-pledges-bigger-fiscal-spending-in-2027-to-backstop-growth"
+    "title": "BOK Taps LS Unit For First Homegrown Gold Purchase in Decades",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/ls-corp-unit-supplies-gold-for-bok-s-reserve-diversification"
   },
   {
-    "title": "Fed’s Musalem Says ‘a Few’ More Rate Hikes Needed",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-14/fed-s-musalem-says-a-few-more-rate-hikes-needed-to-tame-prices"
+    "title": "Colombian Government Pledges to Cut Budget by $900 Million",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/colombian-government-pledges-to-cut-budget-by-900-million"
+  },
+  {
+    "title": "AI taught robots to think. Now they need to learn to move.",
+    "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
   },
   {
     "title": "The AI clone economy",
@@ -706,10 +710,6 @@
   {
     "title": "The EV transition is coming. What happens to gas stations?",
     "link": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/"
-  },
-  {
-    "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-    "link": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/"
   },
   {
     "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
