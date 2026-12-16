@@ -1,11 +1,15 @@
 [
   {
-    "title": "The judgement bubble",
-    "link": "https://openai.com/index/the-judgement-bubble"
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
   },
   {
     "title": "Dynamic Weird Machine Programming",
     "link": "https://openai.com/index/dynamic-weird-machine-programming"
+  },
+  {
+    "title": "The judgement bubble",
+    "link": "https://openai.com/index/the-judgement-bubble"
   },
   {
     "title": "AI use is accelerating. So is the gap between companies.",
@@ -32,16 +36,16 @@
     "link": "https://openai.com/index/is-insurance-the-answer"
   },
   {
-    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+    "title": "How teams across MIXI build software with Codex",
+    "link": "https://openai.com/business/customer-stories/mixi-codex"
   },
   {
     "title": "At CodeRabbit, a designer turns ideas into software with Codex",
     "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
   },
   {
-    "title": "How teams across MIXI build software with Codex",
-    "link": "https://openai.com/business/customer-stories/mixi-codex"
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
   },
   {
     "title": "Introducing GPT‑6.3 Astra",
@@ -114,10 +118,6 @@
   {
     "title": "Pillsbury is rethinking access to its collective legal knowledge",
     "link": "https://openai.com/business/customer-stories/pillsbury"
-  },
-  {
-    "title": "The demand for frontier intelligence",
-    "link": "https://openai.com/index/the-demand-for-frontier-intelligence"
   },
   {
     "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
@@ -312,6 +312,10 @@
     "link": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html"
   },
   {
+    "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+    "link": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html"
+  },
+  {
     "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
     "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html"
   },
@@ -428,8 +432,8 @@
     "link": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html"
   },
   {
-    "title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
-    "link": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html"
+    "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+    "link": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/"
   },
   {
     "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
@@ -508,15 +512,63 @@
     "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
   },
   {
-    "title": "Claude now lets you create widgets on iOS and Android",
-    "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+    "title": "South Korea’s Pickle AI Agent Is a Homegrown Rival to Meta’s Muse",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-16/south-korea-s-pickle-ai-agent-is-a-homegrown-rival-to-meta-s-muse"
+  },
+  {
+    "title": "Anthropic Helps Cover Interest on $5.25 Billion TeraWulf Data Center Deal",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-16/anthropic-helps-cover-interest-on-5-25-billion-terawulf-data-center-deal"
+  },
+  {
+    "title": "India Investors Rank Reform Concerns Above AI, BofA Survey Says",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/india-investors-rank-reform-concerns-above-ai-bofa-survey-says"
+  },
+  {
+    "title": "DNB CEO: Cyber Precautions Create New Risks",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-16/dnb-ceo-cyber-precautions-create-new-risks-video"
+  },
+  {
+    "title": "AI Shopping Threatens Retail Loyalty as Customers Hunt Deals",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/ai-shopping-threatens-retail-loyalty-as-customers-hunt-deals"
+  },
+  {
+    "title": "Nvidia Loses Half Its Value From Peak as Huang Scrutiny Deepens, Fresh Cyberattacks Hit Global Firms",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-16/horizons-middle-east-africa-12-16-2026-video"
+  },
+  {
+    "title": "Woolworths to Be Offline Until 2027 After Crippling Hack",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/fresh-hacks-hit-australia-as-woolworths-crisis-enters-week-two"
+  },
+  {
+    "title": "Saudi Firm Backed by Peter Thiel Fund Draws New Money During War",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/saudi-firm-backed-by-peter-thiel-fund-draws-new-money-during-war"
+  },
+  {
+    "title": "Trump Calls Huang 'Unique' and a 'Genius With a Chip'",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-16/trump-calls-huang-unique-and-a-genius-with-a-chip-video"
+  },
+  {
+    "title": "Japan Unicorn’s 80% Valuation Cut Shows the Power of AI",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/japan-unicorn-s-80-valuation-cut-is-a-lesson-in-the-power-of-ai"
+  },
+  {
+    "title": "Bankers Who Rode Data Center Boom Brace for Deal Slowdown",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/bankers-who-rode-asia-data-center-boom-brace-for-sharp-slowdown"
+  },
+  {
+    "title": "Pether: Bitcoin’s Quantum Risk Is No Reason to Exit",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-16/pether-bitcoin-s-quantum-risk-is-no-reason-to-exit-video"
+  },
+  {
+    "title": "BioNTech Founders Said to Seek Stronger Control of New Venture",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/biontech-founders-said-to-seek-stronger-control-of-new-venture"
   },
   {
     "title": "AI Cyberattacks Could Freeze Bank Accounts, UK’s Burnham Warns",
     "link": "https://www.bloomberg.com/news/articles/2026-12-16/ai-cyberattacks-could-freeze-bank-accounts-uk-s-burnham-warns"
   },
   {
-    "title": "Anthropic Leads AI Stock Rebound as Chip Demand Fears Ease",
+    "title": "Anthropic Leads AI Stock Rebound on New Model Buzz, Chip Relief",
     "link": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-leads-ai-stock-rebound-as-chip-demand-fears-ease"
   },
   {
@@ -540,136 +592,88 @@
     "link": "https://www.bloomberg.com/news/videos/2026-12-16/stonepeak-s-naghdy-on-asia-s-ai-infrastructure-build-out-video"
   },
   {
-    "title": "Japan Unicorn’s 80% Valuation Cut Is a Lesson in the Power of AI",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/japan-unicorn-s-80-valuation-cut-is-a-lesson-in-the-power-of-ai"
+    "title": "Washington Signals Embrace of a Strong Dollar, Now Fueled by AI",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-16/washington-signals-embrace-of-a-strong-dollar-now-fueled-by-ai"
   },
   {
-    "title": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/tsmc-picks-site-for-22-6-billion-chipmaking-plant-in-texas"
+    "title": "Trump’s G20 summit",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-16/trump-s-g20-summit"
   },
   {
-    "title": "New Hacks Hit Australia as Woolworths Crisis Enters Week Two",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/fresh-hacks-hit-australia-as-woolworths-crisis-enters-week-two"
+    "title": "England House Prices Post Sixth Month Without Growth, ONS Says",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/england-house-prices-post-sixth-month-without-growth-ons-says"
   },
   {
-    "title": "Nvidia Plunges 50% From High as Huang Scrutiny Lingers Over Firm",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-s-stock-swings-wildly-as-huang-scrutiny-lingers-over-firm"
-  },
-  {
-    "title": "Mettle Closes $335 Million Debut Fund to Back India AI Startups",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/mettle-closes-335-million-debut-fund-to-back-india-ai-startups"
-  },
-  {
-    "title": "Elon Musk Wants to Be Your Phone Carrier",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-15/elon-musk-wants-to-be-your-phone-carrier-video"
-  },
-  {
-    "title": "Bankers Who Rode Asia Data Center Boom Brace for Sharp Slowdown",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/bankers-who-rode-asia-data-center-boom-brace-for-sharp-slowdown"
-  },
-  {
-    "title": "Lawmakers Challenge TikTok US on ByteDance Relationship",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/lawmakers-challenge-tiktok-us-on-bytedance-relationship"
-  },
-  {
-    "title": "KPMG’s Diane Swonk on Inflation, Economic Outlook",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-15/kpmg-s-diane-swonk-on-inflation-economic-outlook-video"
-  },
-  {
-    "title": "Allstate Hit by Suspected AI-Driven Cyberattacks Last Month",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month"
-  },
-  {
-    "title": "US Computer Exports to Southeast Asia Surged Before Latest Curbs",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/us-computer-exports-to-southeast-asia-surged-before-latest-curbs"
-  },
-  {
-    "title": "LSEG CEO on AI Strategy, Octus and Reflexivity Deals",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-15/lseg-ceo-on-ai-strategy-octus-and-reflexivity-deals-video"
-  },
-  {
-    "title": "Oracle Surges 10% as AI Demand Drives Cloud Revenue Growth | Closing Bell",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-15/oracle-surges-on-ai-cloud-growth-closing-bell-video"
-  },
-  {
-    "title": "Burnham’s Go-Slow Double Act With Healey Is Running Out of Road",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/burnham-s-go-slow-double-act-with-healey-is-running-out-of-road"
-  },
-  {
-    "title": "Argentina Gets US Swap Renewal, IMF Payments to Bolster Finances",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/imf-unlocks-about-900-million-for-argentina-in-program-review"
-  },
-  {
-    "title": "AI Stock Exodus Turns Taiwan’s Next Rate Move Into Tough Call",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/ai-stock-exodus-turns-taiwan-s-next-rate-move-into-tough-call"
-  },
-  {
-    "title": "Japan Trade Deficit Widens as Energy Imports Offset Exports",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/japan-trade-deficit-widens-as-energy-imports-overshadow-exports"
-  },
-  {
-    "title": "Australia Falls Further Behind Peers on Productivity, IMF Says",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/australia-falls-further-behind-peers-on-productivity-imf-says"
-  },
-  {
-    "title": "Australia’s Private Sector Records Sharpest Drop Since May 2020",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/australia-s-private-sector-records-sharpest-drop-since-may-2020"
-  },
-  {
-    "title": "Chile Unexpectedly Raises Key Rate in First Hike Since 2022",
+    "title": "Chile Raises Key Rate in First Hike Since 2022",
     "link": "https://www.bloomberg.com/news/articles/2026-12-15/chile-unexpectedly-raises-key-rate-in-first-hike-since-2022"
   },
   {
-    "title": "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/bank-of-canada-warns-of-risk-posed-by-tech-driven-selloff"
+    "title": "Riksbank Holds Rate and Says Hike in Early 2027 Less Likely",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/riksbank-holds-rate-and-sees-lower-chance-of-start-of-year-hike"
   },
   {
-    "title": "Argentina Monthly Inflation Hits Lowest Level of Milei Era",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/argentina-monthly-inflation-hits-lowest-level-of-milei-era"
+    "title": "Burnham Says Spending Cuts Will Pay for His 10-Year Plan for UK",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/burnham-says-spending-cuts-will-pay-for-his-10-year-plan-for-uk"
   },
   {
-    "title": "Fed’s Williams Says More Rate Hikes Needed to Curb Inflation",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/fed-s-williams-says-more-tightening-needed-to-curb-inflation"
+    "title": "Fed Chairman Warsh’s Favorite US Job Market Gauge Raises Eyebrows",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/fed-chairman-warsh-s-favorite-us-job-market-gauge-raises-eyebrows"
   },
   {
-    "title": "Colombia Raises 2027 Minimum Wage 10.1%, Pressuring Central Bank",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/colombia-raises-2027-minimum-wage-10-1-pressuring-central-bank"
+    "title": "Pound Volatility Jumps as Inflation Complicates BOE Rate Path",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/pound-volatility-jumps-as-inflation-complicates-boe-rate-path"
   },
   {
-    "title": "US Core Producer Prices Rise on Lingering Energy Shock, AI Boom",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/key-gauge-of-us-producer-prices-advances-at-firm-pace"
+    "title": "Norway’s Inflation Worry to Keep Interest Rates on Hold",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/norway-s-inflation-worry-to-keep-rates-on-hold-decision-guide"
   },
   {
-    "title": "Peru Growth Slows More Than Expected as El Niño Takes Toll",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/peru-growth-slows-more-than-expected-as-el-nino-takes-toll"
+    "title": "Steady Inflation and Weak Growth Cloud the Path to a BOE Hike",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/uk-inflation-stands-still-for-the-first-time-in-six-months"
   },
   {
-    "title": "Peru Mining Overhaul Risks Driving Thousands Further Underground",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/peru-mining-overhaul-risks-driving-thousands-further-underground"
+    "title": "Eurozone Business Activity Slows as Top Economies Disappoint",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/eurozone-business-activity-slows-as-top-economies-disappoint"
   },
   {
-    "title": "Hungary Boosts Monetary Policy Caution as Inflation Quickens",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/hungary-holds-rates-as-central-bank-opts-for-caution-over-cuts"
+    "title": "UK Firms Expand at Weakest Pace in Six Months, PMI Shows",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/uk-businesses-expand-at-weakest-pace-in-six-months-pmi-shows"
   },
   {
-    "title": "Greer, Canada Meet in Florida to Resolve Auto, Steel, Aluminum Tariffs",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/greer-canada-meet-in-florida-to-resolve-auto-steel-aluminum-tariffs"
+    "title": "Burnham Effort to Placate Bond Market Is Running Out of Road",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/burnham-s-go-slow-double-act-with-healey-is-running-out-of-road"
   },
   {
-    "title": "Latin America’s Surprise Laggard Is Caught in a Rates Bind",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/latin-america-s-surprise-laggard-is-caught-in-a-rates-bind"
+    "title": "Turkey Seeking ‘Made in Europe’ Inclusion to Defend Auto Exports",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/turkey-seeking-made-in-europe-inclusion-to-defend-auto-exports"
   },
   {
-    "title": "New York Manufacturing Growth Quickens, Powering Employment",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/new-york-manufacturing-grows-at-faster-pace-employment-picks-up"
+    "title": "German Business Activity Grows Less Than Expected in December",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/german-business-activity-grows-less-than-expected-in-december"
   },
   {
-    "title": "Sri Lanka Growth Hits Three-Year Low Amid War, Weather Shock",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/sri-lanka-s-growth-slows-more-than-expected-as-energy-costs-bite"
+    "title": "Indonesia Raises Rate, Signals More Hikes to Boost Rupiah",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/indonesia-hikes-key-rate-to-6-25-after-rupiah-tests-record-lows"
   },
   {
-    "title": "Brazil Sees Rates Staying High Despite Sharper Slowdown",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/brazil-sees-rates-staying-high-despite-sharper-economic-slowdown"
+    "title": "France’s Private Sector Shrinks More Than Expected on Election",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/france-s-private-sector-shrinks-more-than-expected-on-election"
+  },
+  {
+    "title": "BOK Governor Warns Relocation Risks Central Bank’s Independence",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/bok-governor-warns-relocation-risks-central-bank-s-independence"
+  },
+  {
+    "title": "Indonesia Says US Tariffs Cut to 18% in Revised Trade Deal",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/indonesia-amends-us-trade-deal-to-ensure-tariffs-don-t-go-higher"
+  },
+  {
+    "title": "‘China Recession’ Risk Is Back on BofA’s Radar After Over Decade",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/-china-recession-risk-is-back-on-bofa-s-radar-after-over-decade"
+  },
+  {
+    "title": "Introducing AI @ Work",
+    "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/"
   },
   {
     "title": "The Download: Teaching robots to move and the AI clone economy",
@@ -708,8 +712,12 @@
     "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
   },
   {
-    "title": "The Download: An AI doomsday forecast and the end of gas stations",
-    "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/"
+    "title": "AI shopping is glitchy, messy, and maybe great for business",
+    "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism"
+  },
+  {
+    "title": "Detroit can’t hide from Chinese cars forever",
+    "link": "https://www.theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy"
   },
   {
     "title": "Sky blue is the future of LG’s RGB LED TVs",
@@ -742,13 +750,5 @@
   {
     "title": "Of course the Avengers sat down with Kai Cenat",
     "link": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers"
-  },
-  {
-    "title": "AI is getting smarter — and better at hiding what it’s up to",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
-  },
-  {
-    "title": "Muse AI now has a Windows app",
-    "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app"
   }
 ]
