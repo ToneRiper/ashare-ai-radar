@@ -192,6 +192,10 @@
     "link": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/"
   },
   {
+    "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+    "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html"
+  },
+  {
     "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
     "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html"
   },
@@ -308,8 +312,12 @@
     "link": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html"
   },
   {
-    "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
-    "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html"
+    "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+    "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
+  },
+  {
+    "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
+    "link": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html"
   },
   {
     "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
@@ -420,12 +428,36 @@
     "link": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html"
   },
   {
-    "title": "Inside India newsletter: Why frontier AI won’t break India’s IT industry",
-    "link": "https://www.cnbc.com/2026/12/03/india-ai-software-niftyit-tech.html"
+    "title": "How Higgsfield built a fast-growing business around AI video",
+    "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
   },
   {
-    "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-    "link": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html"
+    "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+    "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
+  },
+  {
+    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+    "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+  },
+  {
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+  },
+  {
+    "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+    "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/"
+  },
+  {
+    "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+    "link": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/"
+  },
+  {
+    "title": "Google launches Titanium, its first dedicated frontier cyber model",
+    "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+  },
+  {
+    "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+    "link": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/"
   },
   {
     "title": "State AGs say they don’t need new laws to rein in frontier AI",
@@ -476,116 +508,132 @@
     "link": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/"
   },
   {
-    "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-    "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
+    "title": "Tamiflu Offers No Survival Benefit for Flu Patients in Intensive Care: Study",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/tamiflu-offers-no-survival-benefit-flu-patients-intensive-care-study"
   },
   {
-    "title": "Orange Collective has a new playbook for AI-native venture capital",
-    "link": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
-  },
-  {
-    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-    "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
-  },
-  {
-    "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
-    "link": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/"
-  },
-  {
-    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-    "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
-  },
-  {
-    "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
-    "link": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/"
-  },
-  {
-    "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
-    "link": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/"
-  },
-  {
-    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-    "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
-  },
-  {
-    "title": "How Much Should AI Be Used in Schools?",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-16/how-much-should-ai-be-used-in-schools-video"
-  },
-  {
-    "title": "Woolworths Boss Says Weeks Needed to Restore Online Services",
+    "title": "Woolworths Cyber Crisis to Drag On for Weeks, Embattled CEO Says",
     "link": "https://www.bloomberg.com/news/articles/2026-12-16/woolworths-boss-says-weeks-needed-to-restore-online-services"
   },
   {
-    "title": "AI-Fueled Deals Drive Wall St. to Brink of $5T Year",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-16/ai-fueled-deals-drive-wall-st-to-brink-of-5t-year-video"
+    "title": "Sweden’s Modvion Raises €11 Million for Wooden Wind Towers",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/sweden-s-modvion-raises-11-million-for-wooden-wind-towers"
   },
   {
-    "title": "DOJ Says ‘Legacy System’ Was Impacted in Cybersecurity Incident",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/doj-says-legacy-system-was-impacted-in-cybersecurity-incident"
+    "title": "China Creates Space Surveillance Agency as Rivalry With US Grows",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/china-creates-space-surveillance-agency-as-rivalry-with-us-grows"
   },
   {
-    "title": "Google to Pay $1 Billion, Let Schools Limit AI in Searches",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal"
+    "title": "Taiwanese Stocks Rise on Stabilization Fund Hopes, Tech Rally",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/taiwanese-stocks-rise-on-stabilization-fund-hopes-tech-rally"
   },
   {
-    "title": "Nvidia Chip Smuggling May Have Been Broader Problem, Warner Says",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-chip-smuggling-may-have-been-broader-problem-warner-says"
-  },
-  {
-    "title": "Australia Becomes Cautionary Tale of Hackers Roiling a Country",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/australia-becomes-cautionary-tale-of-hackers-roiling-a-country"
+    "title": "MiniMax’s New Model Sparks Valuation Rethink With 150% Rally",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/minimax-s-new-model-sparks-valuation-rethink-with-130-rally"
   },
   {
     "title": "Hollywood Payroll Firm Faces Steep Cost to Refinance Debt",
     "link": "https://www.bloomberg.com/news/articles/2026-12-16/hollywood-payroll-firm-faces-steep-cost-to-refinance-debt"
   },
   {
-    "title": "Goldman to Top US Equity Sale Ranks",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-16/goldman-to-top-us-equity-sale-ranks-video"
+    "title": "Samsung to Spend Up to $133 Billion to Expand US Chipmaking Operations",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/samsung-to-spend-up-to-133-billion-to-expand-us-chipmaking-operations"
   },
   {
-    "title": "OpenAI Says Fewer Websites Are Blocking ChatGPT AI Agents",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents"
+    "title": "Google Went ‘Hardcore’ in Bringing AI to Kids, Documents Show",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show"
   },
   {
-    "title": "Nvidia Halves From Record High as Huang Scrutiny Grows",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-16/bloomberg-tech-12-16-2026-video"
+    "title": "Lutnick Strikes Combative Tone Ahead of Hearing on Nvidia Chips",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-17/lutnick-strikes-combative-tone-ahead-of-hearing-video"
   },
   {
-    "title": "Ex-Lux Partner Deena Shakir Launches $100M AI Fund",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-16/ex-lux-partner-deena-shakir-launches-100m-ai-fund-video"
+    "title": "Anthropic Seeks $17 Billion For Nvidia Chips: Sources",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video"
   },
   {
-    "title": "Erebor Bank Teams Up With Taiwan to Counter Chinese Investment",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-16/palmer-luckey-bets-on-american-capital-to-counter-china-video"
+    "title": "Chip Stocks Lead Market Rebound as Investors Rotate Back Into Tech",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-16/the-close-12-16-2026-video"
   },
   {
-    "title": "Ramp CEO Eyes IPO as Valuation Hits $78 Billion",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-16/ramp-ceo-eyes-ipo-as-valuation-hits-78-billion-video"
+    "title": "China Leans on Novel Chip Designs to Outsmart US Tech Curbs",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/china-leans-on-novel-chip-designs-to-outsmart-us-tech-curbs"
   },
   {
-    "title": "Janus Henderson Sees Strong AI Demand Despite Tech Rout",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-16/janus-henderson-sees-strong-ai-demand-despite-tech-rout-video"
+    "title": "Rebecca Patterson: Lower Gas Prices Are a Consumer Tax Cut",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-16/patterson-lower-gas-prices-are-a-consumer-tax-cut-video"
   },
   {
-    "title": "The Race to Control AI Has Less Than A Year Left, Ex-Cyber Director Says",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-16/the-race-to-control-ai-has-less-than-a-year-left-ex-cyber-director-says"
+    "title": "How ChatGPT Memory Works and Where to See What It Saved About You",
+    "link": "https://www.bloomberg.com/graphics/2026-openai-chatgpt-saves-sensitive-data/"
   },
   {
-    "title": "Apple Vision Pro: Headset Out of Stock at 99% of Apple Stores for Online Pickup",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/apple-vision-pro-headset-out-of-stock-at-99-of-apple-stores-for-online-pickup"
+    "title": "Brink of $5T Year, $36B Cigarette Bid, 2027 Outlook",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-16/bloomberg-deals-12-16-2026-video"
   },
   {
-    "title": "Influencers Told to Take Down Ads for Online Public School Giant",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/influencers-told-to-take-down-ads-for-online-public-school-giant"
+    "title": "Lutnick Senate Hearing to Put China Chip Policy in Focus",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-16/lutnick-hearing-to-put-china-chip-policy-under-in-focus-video"
   },
   {
-    "title": "Volatility's The Price of Admission Says Ponczek",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-16/volatility-s-the-price-of-admission-says-ponczek-video"
+    "title": "How Much Should AI Be Used in Schools?",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-16/how-much-should-ai-be-used-in-schools-video"
   },
   {
-    "title": "Lawmakers Challenge TikTok US on ByteDance Relationship",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/lawmakers-challenge-tiktok-us-on-bytedance-relationship"
+    "title": "Biggest US Grid PJM Proposes Canceling May 2027 Power Auction",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/pjm-grid-proposes-canceling-may-2027-capacity-auction"
+  },
+  {
+    "title": "AI-Fueled Deals Drive Wall St. to Brink of $5T Year",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-16/ai-fueled-deals-drive-wall-st-to-brink-of-5t-year-video"
+  },
+  {
+    "title": "Philippines Hikes Rate for Fifth Meeting to Tackle Inflation",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/philippines-hikes-key-rate-bangko-sentral-pilipinas-inflation-growth"
+  },
+  {
+    "title": "Czechs to Hold Rates as Policymakers Gauge Mixed Price Signals",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/czechs-to-hold-rates-as-policymakers-gauge-mixed-price-signals"
+  },
+  {
+    "title": "ECB Will Hike Again to Tame Iran War Inflation: Decision Guide",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/ecb-interest-rates-iran-war-inflation-decision-guide"
+  },
+  {
+    "title": "Lapland Tourism Boom is Causing Problems in Santa's Village",
+    "link": "https://www.bloomberg.com/news/features/2026-12-17/lapland-tourism-boom-is-causing-problems-in-santa-s-village"
+  },
+  {
+    "title": "The World Isn’t Ready for the Decline of People",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/the-world-isn-t-ready-for-the-decline-of-people"
+  },
+  {
+    "title": "Japan Said to Expect About ¥40 Trillion of New Bonds in FY27",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/japan-said-to-expect-around-40-trillion-yen-of-new-bonds-in-fy27"
+  },
+  {
+    "title": "India, EU Sign Landmark Trade Agreement",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-17/india-eu-sign-landmark-trade-agreement-video"
+  },
+  {
+    "title": "Australia Dec. Inflation Expectations Fall to Lowest Since July",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/australia-dec-inflation-expectations-fall-to-lowest-since-july"
+  },
+  {
+    "title": "Bank of England Rates Decision Hangs in the Balance: Guide",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-rates-decision-hangs-in-the-balance-guide"
+  },
+  {
+    "title": "New Zealand’s Sluggish Expansion Suggests Gradual RBNZ Hikes",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/new-zealand-economy-grew-less-than-forecast-on-soft-spending"
+  },
+  {
+    "title": "Bessent Says Fed Looking Backwards, Markets Are ‘Reacting’",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/bessent-says-fed-looking-backwards-signals-it-s-hitting-stocks"
+  },
+  {
+    "title": "De Cos Gets EU Leaders’ Green Light to Succeed Lagarde at ECB",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/de-cos-gets-eu-leaders-green-light-to-succeed-lagarde-at-ecb"
   },
   {
     "title": "Treasuries Slide on Data as Yield Curve Extends Steepening",
@@ -598,10 +646,6 @@
   {
     "title": "Argentina Entered Technical Recession As Signs of Recovery Emerge",
     "link": "https://www.bloomberg.com/news/articles/2026-12-16/argentina-entered-technical-recession-as-signs-of-recovery-emerge"
-  },
-  {
-    "title": "Bessent Says Fed Looking Backwards, Signals It’s Hitting Stocks",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/bessent-says-fed-looking-backwards-signals-it-s-hitting-stocks"
   },
   {
     "title": "Chile Taps ‘Chicago Boy’ Fontaine for Central Bank Board",
@@ -622,50 +666,6 @@
   {
     "title": "Argentina Gets US Swap Renewal, IMF Funding Boost",
     "link": "https://www.bloomberg.com/news/articles/2026-12-15/imf-unlocks-about-900-million-for-argentina-in-program-review"
-  },
-  {
-    "title": "Chile Central Bank Hikes Rates Amid ‘Stagflationary’ Outlook",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-15/chile-unexpectedly-raises-key-rate-in-first-hike-since-2022"
-  },
-  {
-    "title": "US Retail Sales Flat as Cheaper Gasoline Offsets Broad Gains",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/us-retail-sales-flat-as-gas-price-drop-masks-broad-resilience"
-  },
-  {
-    "title": "Canada Population Growth Plunges to Lowest Since at Least 1947",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/canada-population-growth-plunges-to-lowest-since-at-least-1947"
-  },
-  {
-    "title": "US Manufacturing Output Declines for First Time Since August",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/us-manufacturing-output-declines-for-first-time-since-august"
-  },
-  {
-    "title": "US Business Activity Expands at Slowest Pace in Nine Months",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/us-business-activity-expands-at-slowest-pace-in-nine-months"
-  },
-  {
-    "title": "US Nov. Retail Sales Flat But Spending Is Resilient",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-16/us-nov-retail-sales-flat-but-spending-is-resilient-video"
-  },
-  {
-    "title": "Turkey Fights to Save Billions in Auto Exports From EU Plan",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/turkey-seeking-made-in-europe-inclusion-to-defend-auto-exports"
-  },
-  {
-    "title": "Global Remittances Buck US Migrant Curbs, War to Top $1 Trillion",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/global-remittances-buck-us-migrant-curbs-war-to-top-1-trillion"
-  },
-  {
-    "title": "Netherlands Eases Tax Breaks for Foreign Pension Funds to Build 140,000 Homes",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/netherlands-eases-tax-breaks-for-foreign-pension-funds-to-build-100-000-homes"
-  },
-  {
-    "title": "Burnham Says Spending Cuts Will Pay for His 10-Year UK Plan",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/burnham-says-spending-cuts-will-pay-for-his-10-year-plan-for-uk"
-  },
-  {
-    "title": "Burnham Effort to Placate Bond Market Is Running Out of Road",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/burnham-s-go-slow-double-act-with-healey-is-running-out-of-road"
   },
   {
     "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
