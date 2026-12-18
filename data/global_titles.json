@@ -1,5 +1,17 @@
 [
   {
+    "title": "How we built Intelligent UI in ChatGPT",
+    "link": "https://openai.com/index/how-we-built-intelligent-ui"
+  },
+  {
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "link": "https://openai.com/index/introducing-gpt-live-1-2"
+  },
+  {
+    "title": "Market beyond your means",
+    "link": "https://openai.com/index/market-beyond-your-means"
+  },
+  {
     "title": "Global post-election report",
     "link": "https://openai.com/index/global-post-election-report"
   },
@@ -48,16 +60,16 @@
     "link": "https://openai.com/index/is-insurance-the-answer"
   },
   {
-    "title": "How teams across MIXI build software with Codex",
-    "link": "https://openai.com/business/customer-stories/mixi-codex"
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
   },
   {
     "title": "At CodeRabbit, a designer turns ideas into software with Codex",
     "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
   },
   {
-    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+    "title": "How teams across MIXI build software with Codex",
+    "link": "https://openai.com/business/customer-stories/mixi-codex"
   },
   {
     "title": "Introducing GPT‑6.3 Astra",
@@ -106,18 +118,6 @@
   {
     "title": "Millennium expands access to OpenAI models and expertise",
     "link": "https://openai.com/index/millennium-expands-openai-access"
-  },
-  {
-    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-  },
-  {
-    "title": "Expanding AI access for California’s public servants",
-    "link": "https://openai.com/index/expanding-ai-access-california-government"
-  },
-  {
-    "title": "Sierra completes 3 months of work in 2 days with Codex",
-    "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
   },
   {
     "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
@@ -194,6 +194,18 @@
   {
     "title": "Airlines bet on the rich like never before to fuel profits for years to come",
     "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html"
+  },
+  {
+    "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+    "link": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html"
+  },
+  {
+    "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+    "link": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html"
+  },
+  {
+    "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+    "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
   },
   {
     "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
@@ -298,18 +310,6 @@
   {
     "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
     "link": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html"
-  },
-  {
-    "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-    "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html"
-  },
-  {
-    "title": "Last-mile delivery companies gain ground as retailers diversify carriers",
-    "link": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html"
-  },
-  {
-    "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
-    "link": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html"
   },
   {
     "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
@@ -428,6 +428,14 @@
     "link": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html"
   },
   {
+    "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+    "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+  },
+  {
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+  },
+  {
     "title": "Thinking Machines launches its real-time AI model in limited preview",
     "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
   },
@@ -500,12 +508,52 @@
     "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
   },
   {
-    "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
-    "link": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/"
+    "title": "Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/microsoft-accelerates-effort-to-ward-off-ai-assisted-hacking"
   },
   {
-    "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
-    "link": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/"
+    "title": "Google Wins Chile Nod to Complete Humboldt Cable to Australia",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/google-wins-chile-nod-to-complete-humboldt-cable-to-australia"
+  },
+  {
+    "title": "Power On: What to Expect from OpenAI’s Voice-Controlled System",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-18/what-to-expect-from-openai-s-voice-controlled-system-video"
+  },
+  {
+    "title": "Huang Safety as Nvidia CEO Holds, For Now, Says Ives",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-18/huang-safety-as-nvidia-ceo-holds-for-now-says-ives-video"
+  },
+  {
+    "title": "Torpe, pero adorable: así es Sprout, el robot humanoide de Amazon",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/torpe-pero-adorable-asi-es-sprout-el-robot-humanoide-de-amazon"
+  },
+  {
+    "title": "Tusk Says AI Plays Growing Role in Cyberattacks on Poland",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/tusk-says-ai-is-increasingly-used-in-cyber-attacks-on-poland"
+  },
+  {
+    "title": "CoreWeave, Nebius Wrestle With AI Doubts But Analysts Don’t Care",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/neocloud-stocks-struggle-with-ai-doubts-but-analysts-don-t-care"
+  },
+  {
+    "title": "Micron Slides After Sales Outlook Fails to Impress Investors",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally"
+  },
+  {
+    "title": "Goldman’s Kaplan on Fed Policy, US Economy, AI Impact",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-kaplan-on-fed-policy-us-economy-ai-impact-video"
+  },
+  {
+    "title": "Amazon's Robot Built to Do Household Chores Is Clumsy but Charming",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming"
+  },
+  {
+    "title": "Sweden’s Saab Gets Order to Boost Brazil’s Gripen Fighter Fleet",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/sweden-s-saab-gets-order-to-boost-brazil-s-gripen-fighter-fleet"
+  },
+  {
+    "title": "AI Companies Shrink Buybacks as Capex Soars and Investors Sour",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/ai-companies-shrink-buybacks-as-capex-soars-and-investors-sour"
   },
   {
     "title": "Dan Ives Sees Tech Stocks ‘Way Disconnected From Fundamentals’",
@@ -540,60 +588,16 @@
     "link": "https://www.bloomberg.com/news/articles/2026-12-18/after-dropping-megaspeed-bain-owned-data-center-cuts-another-tenant"
   },
   {
-    "title": "Saudi E-Commerce Firm Eyes IPO Despite War and Regulatory Shifts",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/saudi-e-commerce-firm-eyes-ipo-despite-war-and-regulatory-shifts"
+    "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Vote",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/atlanta-fed-candidate-drops-out-bank-may-lose-2027-rate-vote"
   },
   {
-    "title": "Singapore Banks Suffer $44 Billion Rout on AI Lending Fears",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow"
-  },
-  {
-    "title": "SaaSpocalypse Risk Returns as Huge Debt Wall Meets Higher Rates",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/saaspocalypse-risk-returns-as-huge-debt-wall-meets-higher-rates"
-  },
-  {
-    "title": "Cyber Threats Emerge As 2027 Market Risk: Market Snapshot",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/cyber-threats-emerge-as-2027-market-risk-market-snapshot-video"
-  },
-  {
-    "title": "Tusk Says AI Is Increasingly Used in Cyber Attacks on Poland",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/tusk-says-ai-is-increasingly-used-in-cyber-attacks-on-poland"
-  },
-  {
-    "title": "中国の先端AI半導体開発、米国への追い上げ戦略と最大の弱点",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/-ai-video"
-  },
-  {
-    "title": "Goldman's Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-hatzius-and-snider-on-the-2027-economy-video"
-  },
-  {
-    "title": "Micron Slides After Sales Outlook Fails to Impress Investors",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally"
-  },
-  {
-    "title": "Neocloud Stocks Struggle With AI Doubts But Analysts Don’t Care",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/neocloud-stocks-struggle-with-ai-doubts-but-analysts-don-t-care"
-  },
-  {
-    "title": "Israel’s New FM Visits UAE, Eisenkot to Meet Trump in Florida, BOJ Hikes to 31-Year High",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/horizons-middle-east-africa-12-18-2026-video"
-  },
-  {
-    "title": "Samsung to End Mexico Oven Production in Wake of Tax Ruling",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-17/samsung-to-end-oven-production-in-mexico-in-wake-of-tax-ruling"
-  },
-  {
-    "title": "Japan’s Renesas to Buy Software Maker Aras for $2.25 Billion",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/japan-s-renesas-to-buy-us-software-firm-aras-for-2-25-billion"
+    "title": "Russia Opens Door to Rate Hike as Wartime Inflation Persists",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/russia-holds-key-rate-as-wartime-inflation-proves-stubborn"
   },
   {
     "title": "US Stocks Drag Amid Micron's Lackluster Forecast; BOJ Hikes Rate",
     "link": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-brief-12-18-2026-video"
-  },
-  {
-    "title": "AI Companies Shrink Buybacks as Capex Soars and Investors Sour",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/ai-companies-shrink-buybacks-as-capex-soars-and-investors-sour"
   },
   {
     "title": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up",
@@ -610,14 +614,6 @@
   {
     "title": "Pound Faces Tough 2027 as Traders Bet on Lower UK Interest Rates",
     "link": "https://www.bloomberg.com/news/articles/2026-12-18/pound-faces-tough-2027-as-traders-bet-on-lower-uk-interest-rates"
-  },
-  {
-    "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Rate Vote",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/atlanta-fed-candidate-drops-out-bank-may-lose-2027-rate-vote"
-  },
-  {
-    "title": "Russia Opens Door to Rate Hike as Wartime Inflation Persists",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/russia-holds-key-rate-as-wartime-inflation-proves-stubborn"
   },
   {
     "title": "ECB’s Moulin Says Rates Are Still Very Moderate Despite Hike",
@@ -668,6 +664,14 @@
     "link": "https://www.bloomberg.com/news/articles/2026-12-18/uk-retail-sales-surprise-by-rising-again-in-november"
   },
   {
+    "title": "Bank of France Slashes Growth Forecast as Uncertainty Weighs",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/bank-of-france-slashes-growth-forecast-as-uncertainty-weighs"
+  },
+  {
+    "title": "The Download: Changing Hollywood’s longevity narrative",
+    "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
+  },
+  {
     "title": "Why people aren’t always onboard with longevity research",
     "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/"
   },
@@ -704,8 +708,28 @@
     "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
   },
   {
-    "title": "Making data security an advantage in the AI era",
-    "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+    "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
+    "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale"
+  },
+  {
+    "title": "007 First Light is getting a sequel",
+    "link": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel"
+  },
+  {
+    "title": "The Snap Specs are a disaster",
+    "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses"
+  },
+  {
+    "title": "The first live-action Zelda movie footage is coming next week",
+    "link": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date"
+  },
+  {
+    "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+    "link": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak"
+  },
+  {
+    "title": "Silksong’s first expansion feels like a grand pirate adventure",
+    "link": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review"
   },
   {
     "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
@@ -722,29 +746,5 @@
   {
     "title": "TP-Link changed its name to Arqorem in the US",
     "link": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban"
-  },
-  {
-    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
-  },
-  {
-    "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-    "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon"
-  },
-  {
-    "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-    "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble"
-  },
-  {
-    "title": "Netflix will stream the World Cup in 2030 and 2034",
-    "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034"
-  },
-  {
-    "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-    "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab"
-  },
-  {
-    "title": "Congress found a guy they’re madder at than Jensen Huang",
-    "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
   }
 ]
