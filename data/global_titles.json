@@ -192,6 +192,10 @@
     "link": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/"
   },
   {
+    "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+    "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html"
+  },
+  {
     "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
     "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html"
   },
@@ -308,8 +312,8 @@
     "link": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html"
   },
   {
-    "title": "Michigan auto industry under pressure from China, Southern states",
-    "link": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html"
+    "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+    "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
   },
   {
     "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
@@ -424,11 +428,7 @@
     "link": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html"
   },
   {
-    "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German Embassy, UK envoy residence",
-    "link": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html"
-  },
-  {
-    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "title": "Thinking Machines launches its real-time AI model in limited preview",
     "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
   },
   {
@@ -496,7 +496,7 @@
     "link": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/"
   },
   {
-    "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+    "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
     "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
   },
   {
@@ -508,164 +508,172 @@
     "link": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/"
   },
   {
-    "title": "How One Obscure Hack Hit Long List of Australian Brands",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/how-one-obscure-hack-compromised-long-list-of-australian-brands"
+    "title": "Dan Ives Sees Tech Stocks ‘Way Disconnected From Fundamentals’",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-18/dan-ives-sees-tech-stocks-disconnected-from-fundamentals-video"
   },
   {
-    "title": "India Plans Drone Manufacturing Hub to Reduce China Reliance",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/india-plans-drone-manufacturing-hub-to-reduce-china-reliance"
+    "title": "US to Build Platform to Warn of AI Supply Chain Disruptions",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/us-to-build-platform-to-warn-of-ai-supply-chain-disruptions"
   },
   {
-    "title": "Black Box Extends Rally on $140 Million Texas Data Center Order",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/black-box-extends-rally-on-140-million-texas-data-center-order"
+    "title": "Anthropic’s UK Workers Averaged About £1.2 Million in Pay",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/anthropic-s-uk-workers-averaged-about-1-2-million-in-pay"
   },
   {
-    "title": "Singapore Banks Suffer $44 Billion Rout as AI Lending Fears Grow",
+    "title": "Uber, Darden Ink Exclusive Deal to Offer Olive Garden Delivery on Uber Eats",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/uber-darden-ink-exclusive-deal-to-offer-olive-garden-delivery-on-uber-eats"
+  },
+  {
+    "title": "Lutnick Shifts Blame on Nvidia Chip Smuggling",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-18/lutnick-shifts-blame-on-nvidia-chip-smuggling"
+  },
+  {
+    "title": "Slopaganda, Human, Agency: Top’ 2024 Words of the Year Reflect AI Fears",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-18/slopaganda-human-agency-top-2024-words-of-the-year-reflect-ai-fears"
+  },
+  {
+    "title": "Oura Rival Whoop Plans New AI Features to Predict Health, Optimize Fitness",
+    "link": "https://www.bloomberg.com/news/features/2026-12-18/oura-rival-whoop-plans-new-ai-features-to-predict-health-optimize-fitness"
+  },
+  {
+    "title": "After Dropping Megaspeed, Bain-Owned Data Center Cuts Another Tenant",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/after-dropping-megaspeed-bain-owned-data-center-cuts-another-tenant"
+  },
+  {
+    "title": "Saudi E-Commerce Firm Eyes IPO Despite War and Regulatory Shifts",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/saudi-e-commerce-firm-eyes-ipo-despite-war-and-regulatory-shifts"
+  },
+  {
+    "title": "Singapore Banks Suffer $44 Billion Rout on AI Lending Fears",
     "link": "https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow"
   },
   {
-    "title": "Japan’s Renesas to Buy Software Maker Aras for $2.25 Billion",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/japan-s-renesas-to-buy-us-software-firm-aras-for-2-25-billion"
+    "title": "SaaSpocalypse Risk Returns as Huge Debt Wall Meets Higher Rates",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/saaspocalypse-risk-returns-as-huge-debt-wall-meets-higher-rates"
   },
   {
-    "title": "For Tata, a Year to Forget. Ambani and Adani Emerge as Winners",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/for-tata-a-year-to-forget-ambani-and-adani-emerge-as-winners"
+    "title": "Cyber Threats Emerge As 2027 Market Risk: Market Snapshot",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-18/cyber-threats-emerge-as-2027-market-risk-market-snapshot-video"
   },
   {
-    "title": "Baillie Gifford Raises Anthropic Stake, Stays Bullish on Nvidia",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/baillie-gifford-raises-anthropic-stake-stays-bullish-on-nvidia"
+    "title": "Tusk Says AI Is Increasingly Used in Cyber Attacks on Poland",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/tusk-says-ai-is-increasingly-used-in-cyber-attacks-on-poland"
   },
   {
-    "title": "Lutnick Defends His Record Amid Cabinet Rifts Over China",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-17/lutnick-defends-his-record-amid-cabinet-rifts-over-china-video"
+    "title": "中国の先端AI半導体開発、米国への追い上げ戦略と最大の弱点",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-18/-ai-video"
   },
   {
-    "title": "NAB Resolves Brief Outage Impacting Account, Transaction Data",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-17/nab-says-some-users-can-t-see-account-balance-transaction-data"
+    "title": "Goldman's Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-hatzius-and-snider-on-the-2027-economy-video"
   },
   {
     "title": "Micron Slides After Sales Outlook Fails to Impress Investors",
     "link": "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally"
   },
   {
-    "title": "AI Rally Accelerates as Chip Stocks Stage Historic Comeback",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-17/the-close-12-17-2026-video"
+    "title": "Neocloud Stocks Struggle With AI Doubts But Analysts Don’t Care",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/neocloud-stocks-struggle-with-ai-doubts-but-analysts-don-t-care"
   },
   {
-    "title": "Revolve’s Fashion Dir. On Brands Best Positioned Amid AI",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-17/revolve-s-fashion-dir-on-brands-best-positioned-amid-ai-video"
+    "title": "Israel’s New FM Visits UAE, Eisenkot to Meet Trump in Florida, BOJ Hikes to 31-Year High",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-18/horizons-middle-east-africa-12-18-2026-video"
   },
   {
-    "title": "DoubleLine’s Bill Campbell on Equity Rally, Bond Outlook",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-17/doubleline-s-bill-campbell-on-equity-rally-bond-outlook-video"
+    "title": "Samsung to End Mexico Oven Production in Wake of Tax Ruling",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/samsung-to-end-oven-production-in-mexico-in-wake-of-tax-ruling"
   },
   {
-    "title": "Fertility Startup Kindbody Divesting Clinics, Pivoting Business",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-17/fertility-startup-kindbody-divesting-clinics-pivoting-business"
+    "title": "Japan’s Renesas to Buy Software Maker Aras for $2.25 Billion",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/japan-s-renesas-to-buy-us-software-firm-aras-for-2-25-billion"
   },
   {
-    "title": "Kroll CEO on Preparing for AI Cyberattack Risks",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-17/kroll-ceo-on-preparing-for-ai-cyberattack-risks-video"
+    "title": "AI Companies Shrink Buybacks as Capex Soars and Investors Sour",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/ai-companies-shrink-buybacks-as-capex-soars-and-investors-sour"
   },
   {
-    "title": "Nvidia Chip Smuggling Into China: How It Works",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-chip-smuggling-into-china-how-it-works"
+    "title": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/central-banks-end-2026-treading-carefully-as-2027-risks-stack-up"
   },
   {
-    "title": "Musk’s Grok Accused of Fueling Man’s Betting Habit, Suicide",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-17/musk-s-grok-accused-in-suit-of-coaching-user-s-betting-suicide"
+    "title": "Putin’s Central Banker Says Too Early to Discuss New Term",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/putin-s-central-banker-says-too-early-to-discuss-new-term"
   },
   {
-    "title": "Micron Outlook Underwhelms Investors After AI-Fueled Rally",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-17/micron-outlook-underwhelms-after-ai-fueled-rally-video"
+    "title": "Central Banks End 2026 Treading Carefully",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-18/central-banks-end-2026-treading-carefully"
   },
   {
-    "title": "‘Acquihire’ Deals Must Face Antitrust Scrutiny, US Agencies Say",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-17/-acquihire-deals-must-face-antitrust-scrutiny-us-agencies-say"
+    "title": "Pound Faces Tough 2027 as Traders Bet on Lower UK Interest Rates",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/pound-faces-tough-2027-as-traders-bet-on-lower-uk-interest-rates"
   },
   {
-    "title": "Micron Sales Forecast Underwhelms Investors",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-17/micron-sales-forecast-underwhelms-investors-video"
+    "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Rate Vote",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/atlanta-fed-candidate-drops-out-bank-may-lose-2027-rate-vote"
   },
   {
-    "title": "Burnham Refuses to Rule Out Tax Rises in 2027’s Spending Review",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/burnham-refuses-to-rule-out-tax-rises-in-2027-s-spending-review"
+    "title": "Russia Opens Door to Rate Hike as Wartime Inflation Persists",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/russia-holds-key-rate-as-wartime-inflation-proves-stubborn"
+  },
+  {
+    "title": "ECB’s Moulin Says Rates Are Still Very Moderate Despite Hike",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-s-moulin-says-rates-are-still-very-moderate-despite-hike"
+  },
+  {
+    "title": "Bank of Spain Sees Inflation Easing Sharply Next Year on Energy",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/bank-of-spain-sees-inflation-easing-sharply-next-year-on-energy"
+  },
+  {
+    "title": "India on Track to Meet Asset Sales, Dividend Goal, Official Says",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/india-on-track-to-meet-asset-sales-dividend-goal-official-says"
+  },
+  {
+    "title": "Dutch Economy Growing Faster on AI Chip Boom, Central Bank Says",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/dutch-economy-growing-faster-on-ai-chip-boom-central-bank-says"
+  },
+  {
+    "title": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/boj-faces-tougher-path-ahead-in-face-of-hawkish-fed-weak-yen"
+  },
+  {
+    "title": "German Recovery Robust But Inflation Is Sticky, Bundesbank Says",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/german-recovery-robust-but-inflation-is-sticky-bundesbank-says"
+  },
+  {
+    "title": "France’s Budget Auditor Says 2027 Deficit Target Is Achievable",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/france-s-budget-auditor-says-2027-deficit-target-is-achievable"
+  },
+  {
+    "title": "BOJ Hikes Rate to Highest Since 1995, Signals More Coming",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/boj-raises-rates-capping-2026-with-most-hikes-since-1989"
+  },
+  {
+    "title": "The BOE’s Next Move Hangs on Whether Inflation Hits Home",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-s-next-move-hangs-on-whether-inflation-hits-home"
+  },
+  {
+    "title": "De Cos Steps Down as BIS Chief Ahead of His Switch to Lead ECB",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/de-cos-steps-down-as-bis-chief-ahead-of-his-switch-to-lead-ecb"
   },
   {
     "title": "IMF Urges Poland to Cut Budget Deficit to Ward Off Shocks",
     "link": "https://www.bloomberg.com/news/articles/2026-12-18/imf-urges-poland-to-cut-budget-deficit-to-ward-off-shocks"
   },
   {
-    "title": "Bank of Japan Raises Benchmark Rate to 1.5%, Marks Third Hike of 2026",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/boj-raises-rates-capping-2026-with-most-hikes-since-1989"
+    "title": "UK Retail Sales Boosted by Promotions Ahead of Tough Christmas",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/uk-retail-sales-surprise-by-rising-again-in-november"
   },
   {
-    "title": "BOJ’s Inflation Concerns Merit Hawkish Stance: Amova’s Fink",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/boj-s-inflation-concerns-merit-hawkish-stance-analyst-video"
+    "title": "Bank of France Slashes Growth Forecast as Uncertainty Weighs",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/bank-of-france-slashes-growth-forecast-as-uncertainty-weighs"
   },
   {
-    "title": "Russia Set to Hold Key Rate After Putin Backs Governor",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/russia-set-to-hold-key-rate-after-putin-backs-governor"
+    "title": "Why people aren’t always onboard with longevity research",
+    "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/"
   },
   {
-    "title": "Japan’s Tax Reforms Offer Glimpse Into Takaichi’s Challenges",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/japan-s-tax-reforms-offer-glimpse-into-takaichi-s-challenges"
-  },
-  {
-    "title": "BOJ Live News: Japan Raises Rates, Most Hikes Since 1989",
-    "link": "https://www.bloomberg.com/news/live-blog/2026-12-18/bank-of-japan-monetary-policy-decision"
-  },
-  {
-    "title": "Britain Prepares for a More Frugal Christmas This Year",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/britain-prepares-for-a-more-frugal-christmas-this-year"
-  },
-  {
-    "title": "Thailand’s Pledge of Painless Deficit Cuts Rests on Rosy Outlook",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/thailand-s-pledge-of-painless-deficit-cuts-rests-on-rosy-outlook"
-  },
-  {
-    "title": "Texas Population Boom Falters With Slowest Growth Since 1988",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-17/texas-population-boom-sputters-with-slowest-growth-since-1988"
-  },
-  {
-    "title": "When Botswana Discovered Diamonds Aren’t Forever",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-17/when-botswana-discovered-diamonds-aren-t-forever"
-  },
-  {
-    "title": "US Population Grows at Record-Slow Pace as Immigration Drops",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-17/us-population-growth-slows-as-immigration-drops-census-says"
-  },
-  {
-    "title": "Banxico Holds Key Interest Rate at 6.25% After Surprise Cut",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-17/banxico-holds-key-interest-rate-at-6-25-after-surprise-cut"
-  },
-  {
-    "title": "Bank of England’s Next Move Hangs on Whether Inflation Hits Home",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-s-next-move-hangs-on-whether-inflation-hits-home"
-  },
-  {
-    "title": "Danish Central Bank Matches ECB Rate Hike to Defend Krone Peg",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-17/danish-central-bank-matches-ecb-rate-hike-to-defend-krone-peg"
-  },
-  {
-    "title": "Bank of England Holds Rates, Says February Hike ‘Possible’",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-holds-rates-says-february-hike-is-possible"
-  },
-  {
-    "title": "ECB Officials Weigh Further Tightening on Sticky Inflation",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-17/ecb-officials-weigh-further-tightening-on-sticky-inflation"
-  },
-  {
-    "title": "US Import Prices Rise on Record Jump in Capital Goods Costs",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-17/us-import-prices-rise-on-record-increase-in-capital-goods-costs"
-  },
-  {
-    "title": "Burnham’s UK Government to Hold Spending Review in the Fall",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-17/burnham-government-to-hold-its-next-spending-review-in-autumn"
-  },
-  {
-    "title": "US Pending Home Sales Fall to Fresh Record Low on High Rates",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-17/us-pending-home-sales-fall-to-fresh-record-low-on-high-rates"
+    "title": "The shocking methane math of the data center boom",
+    "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
   },
   {
     "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
@@ -700,12 +708,20 @@
     "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
   },
   {
-    "title": "Introducing AI @ Work",
-    "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/"
+    "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
   },
   {
-    "title": "The Download: Teaching robots to move and the AI clone economy",
-    "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/"
+    "title": "In 2026, we asked what TVs were really doing with our data",
+    "link": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying"
+  },
+  {
+    "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+    "link": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day"
+  },
+  {
+    "title": "TP-Link changed its name to Arqorem in the US",
+    "link": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban"
   },
   {
     "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
@@ -730,21 +746,5 @@
   {
     "title": "Congress found a guy they’re madder at than Jensen Huang",
     "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
-  },
-  {
-    "title": "I’ve tested many Switch 2 controllers, and these are the best",
-    "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers"
-  },
-  {
-    "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
-    "link": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale"
-  },
-  {
-    "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
-    "link": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale"
-  },
-  {
-    "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
   }
 ]
