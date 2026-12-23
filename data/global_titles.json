@@ -1,5 +1,9 @@
 [
   {
+    "title": "Animating worlds",
+    "link": "https://openai.com/index/animating-worlds"
+  },
+  {
     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
     "link": "https://openai.com/index/chatgpt-financial-services-updates"
   },
@@ -24,12 +28,12 @@
     "link": "https://openai.com/index/next-generation-game-development"
   },
   {
-    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
-  },
-  {
     "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
     "link": "https://openai.com/index/introducing-gpt-6-2-cyber"
+  },
+  {
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
   },
   {
     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -76,12 +80,12 @@
     "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
   },
   {
-    "title": "Dynamic Weird Machine Programming",
-    "link": "https://openai.com/index/dynamic-weird-machine-programming"
-  },
-  {
     "title": "The judgement bubble",
     "link": "https://openai.com/index/the-judgement-bubble"
+  },
+  {
+    "title": "Dynamic Weird Machine Programming",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming"
   },
   {
     "title": "AI use is accelerating. So is the gap between companies.",
@@ -108,16 +112,12 @@
     "link": "https://openai.com/index/is-insurance-the-answer"
   },
   {
-    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-    "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
-  },
-  {
     "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
     "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
   },
   {
-    "title": "How teams across MIXI build software with Codex",
-    "link": "https://openai.com/business/customer-stories/mixi-codex"
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
   },
   {
     "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
@@ -428,6 +428,22 @@
     "link": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html"
   },
   {
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+  },
+  {
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+  },
+  {
+    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+  },
+  {
+    "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+    "link": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/"
+  },
+  {
     "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
     "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
   },
@@ -492,24 +508,32 @@
     "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
   },
   {
-    "title": "Another AI employee leaves Google over frontier pacing concerns",
-    "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
+    "title": "Brazil Police Accuse Ex-Minister Guedes of Crimes Tied to Crypto",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/brazil-police-accuse-ex-minister-guedes-of-crimes-tied-to-crypto"
   },
   {
-    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-    "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+    "title": "Power On: A Year in Review, Tech Edition",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-23/power-on-a-year-in-review-tech-edition-video"
   },
   {
-    "title": "Proton takes on Google Translate with a privacy-focused translation service",
-    "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
+    "title": "Power On: Will the Smart Glass Market Overcome Privacy Concerns?",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-23/will-the-smart-glass-market-overcome-privacy-concerns-video"
   },
   {
-    "title": "Earendil releases Pi Roam, an open source agentic operating system",
-    "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+    "title": "Investors 'Overcapitalizing' AI Sector, Says Richard Bernstein",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-23/investors-overcapitalizing-ai-sector-says-bernstein-video"
+  },
+  {
+    "title": "Power On: Will Apple Roll Out Agentic Siri AI in 2027?",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-23/power-on-will-apple-roll-out-agentic-siri-ai-in-2027-video"
   },
   {
     "title": "AI Cyberattacks Are Overwhelming the World's Cyber Defense Firms",
     "link": "https://www.bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms"
+  },
+  {
+    "title": "Power On Podcast: 2026 Tech Recap & Look Ahead to 2027",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-23/power-on-podcast-2026-tech-recap-look-ahead-to-2027-video"
   },
   {
     "title": "Ethiopia Slaps Egypt With $22.5 Billion Claim Over Obstruction",
@@ -564,28 +588,16 @@
     "link": "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github"
   },
   {
-    "title": "Hedge Fund Indus Eyes More Japan Tech Stocks After Buying Dip",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-23/hedge-fund-indus-eyes-more-japan-tech-stocks-after-buying-dip"
+    "title": "US Durable Goods Manufacturing Is Now Expanding in 49 States",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/us-durable-goods-manufacturing-is-now-expanding-in-49-states"
   },
   {
-    "title": "Nvidia CEO Jensen Huang Scandal and the Legal Fallout: What to Know",
-    "link": "https://www.bloomberg.com/news/features/2026-12-23/nvidia-ceo-jensen-huang-scandal-and-the-legal-fallout-what-to-know"
+    "title": "Inside Brazil’s Deadly Pesticide Black Market",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-17/inside-brazil-s-deadly-pesticide-black-market-video"
   },
   {
-    "title": "Australia Suspends Several Web Services to Reduce Cyber Risk",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-23/australian-securities-investments-commission-halts-online-services-corporate-cyber-risk"
-  },
-  {
-    "title": "Trump Says He’s ‘Looking At’ Bill Curbing Chip Exports",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-23/trump-says-he-s-looking-at-bill-curbing-chip-exports-video"
-  },
-  {
-    "title": "Biggest US Grid Watchdog Calls for Halt to Data Center Hookups",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups"
-  },
-  {
-    "title": "In a Year of Huge Hits, the TV Industry Had None",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-22/in-a-year-of-huge-hits-the-tv-industry-had-none"
+    "title": "The US Town at the Center of a Nuclear Future",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-23/the-us-town-at-the-center-of-a-nuclear-future-video"
   },
   {
     "title": "US Consumer Spending Picks Up as Key Inflation Gauge Slows",
@@ -656,16 +668,16 @@
     "link": "https://www.bloomberg.com/news/articles/2026-12-22/rbnz-reviews-operations-to-prepare-for-cyber-threats-shocks-to-economy"
   },
   {
-    "title": "Swap Traders Bet Taiwan Isn’t Done With Interest Rate Hikes Yet",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-23/swap-traders-bet-taiwan-isn-t-done-with-interest-rate-hikes-yet"
+    "title": "The problem with crop-based jet fuel",
+    "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
   },
   {
-    "title": "Thailand Set to Hold Rate as Uneven Recovery Warrants Support",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-23/thailand-set-to-hold-rate-as-uneven-recovery-warrants-support"
+    "title": "See the data behind our investigation of deaths at the border",
+    "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
   },
   {
-    "title": "Meloni’s Budget Approved by Lower House as Italy Election Looms",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-22/meloni-s-budget-approved-by-lower-house-as-italy-election-looms"
+    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+    "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
   },
   {
     "title": "The Download: Science’s existential AI crisis and the right to know",
@@ -696,16 +708,32 @@
     "link": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
   },
   {
-    "title": "The six worst technologies of 2026",
-    "link": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"
+    "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+    "link": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale"
   },
   {
-    "title": "The Download: Changing Hollywood’s longevity narrative",
-    "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
+    "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+    "link": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration"
   },
   {
-    "title": "Why people aren’t always on board with longevity research",
-    "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/"
+    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+  },
+  {
+    "title": "2026, shipped",
+    "link": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped"
+  },
+  {
+    "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
+    "link": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale"
+  },
+  {
+    "title": "Claude is refusing to do a ton of math now",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+  },
+  {
+    "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
+    "link": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers"
   },
   {
     "title": "Friend’s AI pendant is now $999 per month",
@@ -718,33 +746,5 @@
   {
     "title": "The year wearables got creepy",
     "link": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap"
-  },
-  {
-    "title": "Meta is glasslighting me on smart glasses privacy",
-    "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses"
-  },
-  {
-    "title": "No human in the loop",
-    "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop"
-  },
-  {
-    "title": "This $99 phone has a vibe-codable OS",
-    "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os"
-  },
-  {
-    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
-  },
-  {
-    "title": "Mathematicians challenge OpenAI to show its receipts",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
-  },
-  {
-    "title": "Xbox service is ‘back to normal’ after this morning’s outage",
-    "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues"
-  },
-  {
-    "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
-    "link": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale"
   }
 ]
