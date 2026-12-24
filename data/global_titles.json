@@ -4,6 +4,10 @@
     "link": "https://openai.com/index/animating-worlds"
   },
   {
+    "title": "A Sonnet for Another Machine",
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+  },
+  {
     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
     "link": "https://openai.com/index/chatgpt-financial-services-updates"
   },
@@ -28,12 +32,12 @@
     "link": "https://openai.com/index/next-generation-game-development"
   },
   {
-    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-    "link": "https://openai.com/index/introducing-gpt-6-2-cyber"
-  },
-  {
     "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
     "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+  },
+  {
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "link": "https://openai.com/index/introducing-gpt-6-2-cyber"
   },
   {
     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -48,8 +52,8 @@
     "link": "https://openai.com/index/introducing-gpt-live-1-2"
   },
   {
-    "title": "From better models to faster inference with Etched",
-    "link": "https://openai.com/index/faster-inference-with-etched"
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "link": "https://openai.com/business/customer-stories/qodo"
   },
   {
     "title": "Market beyond your means",
@@ -60,8 +64,8 @@
     "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
   },
   {
-    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-    "link": "https://openai.com/business/customer-stories/qodo"
+    "title": "From better models to faster inference with Etched",
+    "link": "https://openai.com/index/faster-inference-with-etched"
   },
   {
     "title": "Global post-election report",
@@ -110,10 +114,6 @@
   {
     "title": "Is insurance the answer?",
     "link": "https://openai.com/index/is-insurance-the-answer"
-  },
-  {
-    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
   },
   {
     "title": "At CodeRabbit, a designer turns ideas into software with Codex",
@@ -312,6 +312,10 @@
     "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html"
   },
   {
+    "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+    "link": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html"
+  },
+  {
     "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
     "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
   },
@@ -424,8 +428,12 @@
     "link": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html"
   },
   {
-    "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
-    "link": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html"
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+  },
+  {
+    "title": "Tesla delivers its first Cybercab to a private customer",
+    "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
   },
   {
     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -500,12 +508,44 @@
     "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/"
   },
   {
-    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-    "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+    "title": "Singapore to Bring Criminal Charges in Megaspeed Probe",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe"
   },
   {
-    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-    "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+    "title": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom"
+  },
+  {
+    "title": "China Threatens to Retaliate Against US Over New Tech Curbs",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-24/china-threatens-to-retaliate-against-us-over-latest-tech-curbs"
+  },
+  {
+    "title": "OpenAI Resumes Use of Experimental AI Under Better Controls",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls"
+  },
+  {
+    "title": "US-China Trade Truce Faces Chip Export Control Pushback",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-24/us-china-trade-truce-faces-chip-export-control-pushback-video"
+  },
+  {
+    "title": "SpaceX Acknowledges Slowing Starlink Over Ukraine Drone Use",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/spacex-offers-more-details-on-ukraine-starlink-controversy"
+  },
+  {
+    "title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund"
+  },
+  {
+    "title": "Cable One Delisted From NYSE Due to Low Share Price",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/cable-one-delisted-from-nyse-due-to-low-share-price"
+  },
+  {
+    "title": "Hello Kitty Maker Bets Big on Movies and Games",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-23/hello-kitty-maker-bets-big-on-movies-and-games-video"
+  },
+  {
+    "title": "Daymond John & Kerim Kfuri on Supply Chain Management",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-23/daymond-john-kerim-kfuri-on-supply-chain-management-video"
   },
   {
     "title": "Brazil Police Accuse Ex-Minister Guedes of Crimes Tied to Crypto",
@@ -548,44 +588,36 @@
     "link": "https://www.bloomberg.com/news/articles/2026-12-23/amazon-makeshift-delivery-hubs-bring-chaos-to-nyc-sidewalks"
   },
   {
-    "title": "AI Turned Video Games Into a Very Expensive Hobby",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/ai-turned-video-games-into-a-very-expensive-hobby"
+    "title": "Ueda Sees AI as Key Factor for Timing, Pace of Rate Hikes",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-24/boj-s-ueda-sees-ai-as-key-factor-for-timing-pace-of-rate-hikes"
   },
   {
-    "title": "Holiday Shoppers Revolt Over ‘AI Slop’ Infiltrating Christmas Markets",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-23/holiday-shoppers-revolt-over-ai-slop-infiltrating-christmas-markets"
+    "title": "What Could Knock the Global Economy Off Course in 2027?",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-24/what-could-knock-the-global-economy-off-course-in-2027"
   },
   {
-    "title": "China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says"
+    "title": "Thai Rice Farmers Face Planting Cuts Despite Surging Prices",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-24/thai-rice-farmers-face-planting-cuts-despite-surging-prices"
   },
   {
-    "title": "Japan Says US Chip Curbs Could Hurt Others’ Sovereignty",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-22/japan-says-us-chip-curbs-could-hurt-other-nations-sovereignty"
+    "title": "BOK Relocation Plan Prompts Head-Shaving Protest",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-24/bok-relocation-plan-prompts-head-shaving-protest-video"
   },
   {
-    "title": "US Clears Sale of Telecom Italia’s Subsea Cable Unit Sparkle",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-23/us-clears-sale-of-telecom-italia-s-subsea-cable-unit-sparkle"
+    "title": "Japan Said to More Than Double Retail JGB Sales to $95.8 billion",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-said-to-more-than-double-retail-jgb-sales-to-95-8-billion"
   },
   {
-    "title": "Europe’s Top Warehouse Developer Panattoni Eyes Major Asia Push",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-23/europe-s-top-warehouse-developer-panattoni-eyes-major-asia-push"
+    "title": "Fight Over Korean Central Bank’s Home Puts Autonomy in Focus",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/fight-over-korean-central-bank-s-home-puts-autonomy-in-focus"
   },
   {
-    "title": "AI Investment Cycle Has Longevity says JPMorgan's Clee",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-23/ai-investment-cycle-has-longevity-says-jpmorgan-s-clee-video"
+    "title": "Takaichi’s Record Budget Allays Bond Fears While Risks Remain",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/takaichi-s-record-budget-allays-bond-fears-while-risks-remain"
   },
   {
-    "title": "Hong Kong Stocks Outperform as Buyers Target Beaten-Down Shares",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-23/hong-kong-stocks-outperform-as-buyers-target-beaten-down-shares"
-  },
-  {
-    "title": "Palantir Faces Rivals and Mistrust at NATO AI Targeting Project",
-    "link": "https://www.bloomberg.com/news/features/2026-12-23/palantir-faces-rivals-and-mistrust-at-nato-ai-targeting-project"
-  },
-  {
-    "title": "Bitcoin Surges After Anthropic Research on Quantum Threat",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github"
+    "title": "Uruguay Hikes Key Rate to 6.25% Amid Above Target Inflation",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/uruguay-hikes-key-rate-to-6-25-amid-above-target-inflation"
   },
   {
     "title": "US Durable Goods Manufacturing Is Now Expanding in 49 States",
@@ -600,12 +632,20 @@
     "link": "https://www.bloomberg.com/news/videos/2026-12-23/the-us-town-at-the-center-of-a-nuclear-future-video"
   },
   {
+    "title": "US New-Home Sales Drop to Lowest Level Since September 2022",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/us-new-home-sales-slump-to-slowest-pace-since-september-2022"
+  },
+  {
     "title": "US Consumer Spending Picks Up as Key Inflation Gauge Slows",
     "link": "https://www.bloomberg.com/news/articles/2026-12-23/us-consumer-spending-picks-up-core-pce-inflation-rises-0-2"
   },
   {
     "title": "Canada Economy Tracking Decline After October Expansion",
     "link": "https://www.bloomberg.com/news/articles/2026-12-23/canada-economy-tracking-decline-after-october-expansion"
+  },
+  {
+    "title": "Mexico Inflation Soars to Two-Year High in Test for Banxico",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/mexico-s-inflation-soars-more-than-expected-in-test-for-banxico"
   },
   {
     "title": "Brazil Inflation Tops 5% on Food Even as Rates Weigh on Growth",
@@ -626,46 +666,6 @@
   {
     "title": "Singapore Core Inflation Quickens as Cost Pressures Persist",
     "link": "https://www.bloomberg.com/news/articles/2026-12-23/singapore-core-inflation-beats-estimates-quickens-anew-to-1-9"
-  },
-  {
-    "title": "Japan Said to Use 3.9% Rate to Calculate Debt-Servicing Costs",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-23/japan-said-to-use-3-9-rate-to-calculate-debt-servicing-costs"
-  },
-  {
-    "title": "Japan’s Debt-Servicing Costs Said to Hit Record ¥34.7 Trillion",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-23/japan-s-debt-servicing-costs-said-to-hit-record-34-7-trillion"
-  },
-  {
-    "title": "Philippine First-Quarter Debt Sales to Rise as Growth Slumps",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-23/philippines-plans-62-increase-in-first-quarter-debt-sales"
-  },
-  {
-    "title": "Fight Over Korean Central Bank’s Home Puts Autonomy in Focus",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-23/fight-over-korean-central-bank-s-home-puts-autonomy-in-focus"
-  },
-  {
-    "title": "Big Chinese Regions Ask More of Workers to Fund Health Benefits",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-23/big-chinese-regions-ask-more-of-workers-to-fund-health-benefits"
-  },
-  {
-    "title": "South Korea’s BOK Relocation Plan Prompts Head-Shaving Protest",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-22/korea-to-unveil-financial-institutions-for-relocation-from-seoul"
-  },
-  {
-    "title": "Takaichi Unveils Record Japan Budget, Keeps Borrowing in Check",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-23/japan-sanae-takaichi-record-budget-for-next-year-2027-debt-spending-plan"
-  },
-  {
-    "title": "UK Tin Can Fights for Survival as Doomsday Preppers Stock Up",
-    "link": "https://www.bloomberg.com/news/features/2026-12-23/uk-tin-can-fights-for-survival-as-doomsday-preppers-stock-up"
-  },
-  {
-    "title": "Vietnam Bank Lending Beats 15% Annual Goal as Central Bank Vows Stable Dong",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-23/vietnam-bank-lending-beats-15-annual-goal-as-central-bank-vows-stable-dong"
-  },
-  {
-    "title": "RBNZ Reviews Restructure, Readiness for Economic Shocks",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-22/rbnz-reviews-operations-to-prepare-for-cyber-threats-shocks-to-economy"
   },
   {
     "title": "The problem with crop-based jet fuel",
@@ -708,6 +708,14 @@
     "link": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
   },
   {
+    "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+    "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
+  },
+  {
+    "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+    "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
+  },
+  {
     "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
     "link": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale"
   },
@@ -738,13 +746,5 @@
   {
     "title": "Friend’s AI pendant is now $999 per month",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
-  },
-  {
-    "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
-    "link": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review"
-  },
-  {
-    "title": "The year wearables got creepy",
-    "link": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap"
   }
 ]
