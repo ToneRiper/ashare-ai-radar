@@ -192,6 +192,10 @@
     "link": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/"
   },
   {
+    "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
+    "link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html"
+  },
+  {
     "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
     "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
   },
@@ -306,10 +310,6 @@
   {
     "title": "Boeing to cut more than 800 workers in Washington state",
     "link": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html"
-  },
-  {
-    "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
-    "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html"
   },
   {
     "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
@@ -428,6 +428,10 @@
     "link": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html"
   },
   {
+    "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+    "link": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/"
+  },
+  {
     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
     "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
   },
@@ -504,23 +508,59 @@
     "link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"
   },
   {
-    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-    "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    "title": "Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns"
   },
   {
-    "title": "HKMA Demands Report From StanChart After Record Cash Injection",
+    "title": "IonQ to Join S&P MidCap 400 Index; Xerox Up on Cyberattack Concerns | Stock Movers",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-29/ionq-to-join-s-p-midcap-400-index-xerox-rallies-video"
+  },
+  {
+    "title": "'Need to be in AI Trade,' But Selectivity is Key, Says Modera's Gaurav Malik",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-29/-need-to-be-in-ai-trade-selectivity-is-key-says-malik-video"
+  },
+  {
+    "title": "Liberty Global to Sell Belgian Wyre Stake for €711 Million",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/liberty-global-to-sell-stake-in-belgium-s-wyre-for-711-million"
+  },
+  {
+    "title": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/shopify-rebounds-to-fresh-record-high-on-ai-shopping-optimism"
+  },
+  {
+    "title": "Is the iPhone Behind Falling Birthrates?",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-29/opinion-is-the-iphone-behind-falling-birthrates-video"
+  },
+  {
+    "title": "AI Trade ‘Wobbles’ to Bring Rate Volatility in 2027, Says TD Securities’ Brooks",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-29/ai-wobbles-to-bring-rate-volatility-in-2027-brooks-video"
+  },
+  {
+    "title": "Nvidia Faces Continuing Pressure From Skeptical Lawmakers, Leery Investors",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-29/nvidia-faces-continuing-pressure-from-skeptical-lawmakers-leery-investors"
+  },
+  {
+    "title": "Google Labs Team Tries to Turn Gemini Into Hit AI Products",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products"
+  },
+  {
+    "title": "HKMA Demands Report From StanChart After Widespread Outage",
     "link": "https://www.bloomberg.com/news/articles/2026-12-29/hkma-overnight-lending-to-banks-hits-record-after-lender-outage"
   },
   {
-    "title": "Ant Unit Robbyant Raises $898 Million for Humanoid Expansion",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-29/ant-unit-robbyant-raises-898-million-for-humanoid-expansion"
+    "title": "Singapore Gaming Operator Latest to be Hit By Cyber Hack",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/singapore-gaming-operator-latest-to-be-hit-by-cyber-hack"
   },
   {
     "title": "Singapore’s IHH Healthcare Restricts Hospital Websites Post Cybersecurity Breach",
     "link": "https://www.bloomberg.com/news/articles/2026-12-29/singapore-s-ihh-healthcare-restricts-hospital-websites-post-cybersecurity-breach"
   },
   {
-    "title": "US Removes Chinese Memory Firm CXMT from Pentagon Blacklist",
+    "title": "Ant Unit Robbyant Raises $898 Million for Humanoid Expansion",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/ant-unit-robbyant-raises-898-million-for-humanoid-expansion"
+  },
+  {
+    "title": "US Removes Chinese Memory Firm CXMT From Pentagon Blacklist",
     "link": "https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist"
   },
   {
@@ -548,44 +588,32 @@
     "link": "https://www.bloomberg.com/news/articles/2026-12-28/nextdc-rejects-goodman-digital-realty-bid-to-take-board-seats"
   },
   {
-    "title": "Nordstrom Forges Path Forward as a Private Company",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-28/nordstrom-forges-path-forward-as-a-private-company-video"
+    "title": "Poland Extends Fuel Price Shield to Curb Rate-Hike Pressure",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/poland-extends-fuel-price-shield-to-curb-rate-hike-pressure"
   },
   {
-    "title": "Strategy (MSTR) Pauses BTC Buying, Repurchases $243 Million of Preferred Shares",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-28/strategy-mstr-pauses-btc-buying-repurchases-243-million-of-preferred-shares"
+    "title": "Italy’s Senate Passes Meloni’s Final Budget Ahead of Elections",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/italy-s-senate-passes-meloni-s-final-budget-ahead-of-elections"
   },
   {
-    "title": "Market Optimism Overlooks AI Spending Risks: Noviskis",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-28/market-optimism-overlooks-ai-spending-risks-noviskis-video"
+    "title": "Banxico Loses Its Biggest Hawk as Credibility Concerns Mount",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/banxico-loses-its-biggest-hawk-as-credibility-concerns-mount"
   },
   {
-    "title": "Trades That Defined 2026",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-28/trades-that-defined-2026-video"
+    "title": "UK Jobs Are Being Devoured by AI’s Advance, Recruiter Warns",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/uk-jobs-are-being-devoured-by-ai-s-advance-recruiter-warns"
   },
   {
-    "title": "Electrolux Cyberattack May Have Exposed Australian Customer Data",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-28/electrolux-cyberattack-may-have-exposed-australian-customer-data"
+    "title": "Turkey Plans to Curb Fuel Tax Hikes to Ease Price Pressures",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/turkey-plans-to-curb-fuel-tax-hikes-to-ease-price-pressures"
   },
   {
-    "title": "Anthropic Faces Greater Scrutiny in 2027 on Sales and AI Safety",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-28/anthropic-faces-greater-scrutiny-in-2027-on-sales-and-ai-safety"
+    "title": "How will we know when we’ve found life beyond Earth?",
+    "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/"
   },
   {
-    "title": "Why We're Still Learning From Perry Mehrling (1959-2026)",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-28/why-we-re-still-learning-from-perry-mehrling-1959-2026-video"
-  },
-  {
-    "title": "US Merchandise-Trade Deficit Unexpectedly Widens to Record",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-28/us-merchandise-trade-deficit-unexpectedly-widens-to-record"
-  },
-  {
-    "title": "Senegal Sends Tax Plan Back for Review After Committee Rejection",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-28/senegal-sends-tax-plan-back-for-review-after-committee-rejection"
-  },
-  {
-    "title": "India’s Factory Output Growth Hits Over One-Year Low in November",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-factory-output-growth-hits-over-one-year-low-in-november"
+    "title": "Four predictions for cybersecurity in 2027",
+    "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
   },
   {
     "title": "This invisible light could make indoor air safer",
@@ -620,12 +648,32 @@
     "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/"
   },
   {
-    "title": "This astrophysicist’s techniques could reveal the very first stars",
-    "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/"
+    "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+    "link": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review"
   },
   {
-    "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-    "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/"
+    "title": "A new app tries to redefine your relationship with phone calls",
+    "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks"
+  },
+  {
+    "title": "PlayStation has been training AI on your personal data for months",
+    "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+  },
+  {
+    "title": "Claude’s office suite is a logical step toward workplace slopification",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+  },
+  {
+    "title": "A guide to Congress’ big plans for Big Tech",
+    "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
+  },
+  {
+    "title": "The movies we couldn’t stop talking about in 2026",
+    "link": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important"
+  },
+  {
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
   },
   {
     "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
@@ -638,33 +686,5 @@
   {
     "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
-  },
-  {
-    "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-    "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display"
-  },
-  {
-    "title": "I’m ready to hand my inbox over to AI",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
-  },
-  {
-    "title": "The year AI broke our faith in the written world",
-    "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
-  },
-  {
-    "title": "The Pixel Tag is almost the best Android tracker around",
-    "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review"
-  },
-  {
-    "title": "The AI race to where?",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
-  },
-  {
-    "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-    "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on"
-  },
-  {
-    "title": "How China’s EVs became an existential threat to the US",
-    "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit"
   }
 ]
