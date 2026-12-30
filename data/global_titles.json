@@ -312,6 +312,10 @@
     "link": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html"
   },
   {
+    "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+    "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html"
+  },
+  {
     "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
     "link": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html"
   },
@@ -424,8 +428,12 @@
     "link": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html"
   },
   {
-    "title": "Australia charges man who allegedly hired private investigator to spy for China",
-    "link": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html"
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+  },
+  {
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
   },
   {
     "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
@@ -500,16 +508,44 @@
     "link": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/"
   },
   {
-    "title": "Elizabeth Holmes has a new legal team",
-    "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/"
+    "title": "Meta AI Chief Apologizes for ‘Totally Dumb’ Remarks to Founders",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-30/meta-ai-chief-apologizes-for-totally-dumb-remarks-to-founders"
   },
   {
-    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    "title": "Singapore Cyberattacks Expose Millions of Records as AI Fuels Hacking Threats",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-30/singapore-cyberattacks-expose-millions-of-records-as-ai-fuels-hacking-threats"
   },
   {
-    "title": "Google System Breached by Hacker Who Stole Gemini AI Code",
+    "title": "South Korea Blocks Naver’s Takeover of Top Crypto Exchange",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-blocks-naver-s-takeover-of-top-crypto-exchange"
+  },
+  {
+    "title": "Huawei Touts Sales Record and Massive AI Chip Demand",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand"
+  },
+  {
+    "title": "Google AI Hack Stokes Fears of Stolen Code Used as Cyberweapons",
     "link": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code"
+  },
+  {
+    "title": "Singapore Wealth Manager Endowus Reports Hack of Client Data",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/singapore-wealth-manager-endowus-reports-hack-of-client-data"
+  },
+  {
+    "title": "From Firmus Debacle to CXMT Blockbuster: Asia’s IPOs of 2026",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/from-firmus-debacle-to-cxmt-blockbuster-asia-s-ipos-of-2026"
+  },
+  {
+    "title": "Hacker Steals Google Gemini AI Code",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-29/hacker-steals-google-gemini-ai-code-video"
+  },
+  {
+    "title": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-29/s-p-500-sends-death-cross-signal-on-ai-selloff-video"
+  },
+  {
+    "title": "Tech CEOs Including Musk, Altman, Pichai to Testify at US House AI Hearing",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing"
   },
   {
     "title": "US Slams EU Deforestation Rules Ahead of Policy’s Rollout",
@@ -522,10 +558,6 @@
   {
     "title": "SpaceX Asks to Launch Satellite Network for Moon Communications",
     "link": "https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications"
-  },
-  {
-    "title": "Tech CEOs Including Musk, Altman, Pichai to Testify at US House AI Hearing",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing"
   },
   {
     "title": "Cyber Risks Weigh on Bank Stocks for 2027",
@@ -556,36 +588,16 @@
     "link": "https://www.bloomberg.com/news/videos/2026-12-29/opinion-is-the-iphone-behind-falling-birthrates-video"
   },
   {
-    "title": "AI Trade ‘Wobbles’ to Bring Rate Volatility in 2027, Says TD Securities’ Brooks",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-29/ai-wobbles-to-bring-rate-volatility-in-2027-brooks-video"
+    "title": "WEF Founder Schwab Says He Won’t Attend 2027 Davos Meeting",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-30/wef-founder-schwab-says-he-won-t-attend-2027-davos-meeting"
   },
   {
-    "title": "Nvidia Faces Continuing Pressure From Skeptical Lawmakers, Leery Investors",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-29/nvidia-faces-continuing-pressure-from-skeptical-lawmakers-leery-investors"
+    "title": "Japan’s Takaichi Touts Stock Gain Benefits for Wider Economy",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-30/japan-s-takaichi-touts-stock-gain-benefits-for-broader-economy"
   },
   {
-    "title": "Google Labs Team Tries to Turn Gemini Into Hit AI Products",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products"
-  },
-  {
-    "title": "HKMA Demands Report From StanChart After Widespread Outage",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-29/hkma-overnight-lending-to-banks-hits-record-after-lender-outage"
-  },
-  {
-    "title": "Singapore Gaming Operator Latest to be Hit By Cyber Hack",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-29/singapore-gaming-operator-latest-to-be-hit-by-cyber-hack"
-  },
-  {
-    "title": "Singapore’s IHH Healthcare Restricts Hospital Websites Post Cybersecurity Breach",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-29/singapore-s-ihh-healthcare-restricts-hospital-websites-post-cybersecurity-breach"
-  },
-  {
-    "title": "Ant Unit Robbyant Raises $898 Million for Humanoid Expansion",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-29/ant-unit-robbyant-raises-898-million-for-humanoid-expansion"
-  },
-  {
-    "title": "US Removes Chinese Memory Firm CXMT From Pentagon Blacklist",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist"
+    "title": "UK House Prices End 2026 With Another Decline, Nationwide Says",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-30/uk-house-prices-end-2026-with-another-decline-nationwide-says"
   },
   {
     "title": "Russia Mulls Cuts to Trillions of Rubles in Refinery Payouts",
@@ -652,6 +664,14 @@
     "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/"
   },
   {
+    "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+    "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
+  },
+  {
+    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+  },
+  {
     "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
     "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale"
   },
@@ -682,13 +702,5 @@
   {
     "title": "The movies we couldn’t stop talking about in 2026",
     "link": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important"
-  },
-  {
-    "title": "Anthropic removes Claude feature that silently scanned your devices",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
-  },
-  {
-    "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-    "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale"
   }
 ]
