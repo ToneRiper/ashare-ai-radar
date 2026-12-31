@@ -312,6 +312,14 @@
     "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html"
   },
   {
+    "title": "China's factory activity contracts for a third straight month",
+    "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
+  },
+  {
+    "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+    "link": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html"
+  },
+  {
     "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
     "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html"
   },
@@ -420,14 +428,6 @@
     "link": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html"
   },
   {
-    "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
-    "link": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html"
-  },
-  {
-    "title": "China’s November import growth hit five-year high, outpacing exports for second month",
-    "link": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html"
-  },
-  {
     "title": "Is Kalshi stacked against the little guy?",
     "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
   },
@@ -508,8 +508,40 @@
     "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/"
   },
   {
-    "title": "SpaceX, Tesla Lose Anthropic AI Access After Reported Covert Model Use",
+    "title": "Singapore Healthcare a Key Area of Cyber Attacks, Minister Says",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-healthcare-a-key-area-of-cyber-attacks-minister-says"
+  },
+  {
+    "title": "Maybank Singapore Cyber Hacker Exploited Authentication Gaps",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-30/maybank-singapore-hacker-exploited-online-authentication-flaws"
+  },
+  {
+    "title": "Sunrise CEO Warns on US-China Critical Minerals Feud",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-31/sunrise-ceo-warns-on-us-china-critical-minerals-feud-video"
+  },
+  {
+    "title": "China Set to Start With Measured Retaliation to US Chip Move",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-30/china-set-to-start-with-measured-retaliation-over-us-chip-curbs"
+  },
+  {
+    "title": "Italy Startup Domyn Said to Make Last-Minute AI Gigafactory Bid",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-30/italy-startup-domyn-said-to-make-last-minute-ai-gigafactory-bid"
+  },
+  {
+    "title": "Brookfield and CDK Reach Debt Revamp Deal Giving It More Time",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-30/brookfield-and-cdk-reach-debt-revamp-deal-giving-it-more-time"
+  },
+  {
+    "title": "AI Warnings Trigger a Push to Replace World’s Cryptography",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-30/ai-warnings-trigger-a-push-to-replace-the-world-s-cryptography"
+  },
+  {
+    "title": "Musk Says SpaceX’s Anthropic Access Restored After Dispute",
     "link": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt"
+  },
+  {
+    "title": "Hacker steals Gemini AI code, alarming security experts",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-30/hacker-steals-gemini-ai-code-alarming-security-experts-video"
   },
   {
     "title": "Snap Reaches $500 Million Deal With States Over Child Harms",
@@ -522,10 +554,6 @@
   {
     "title": "European Stocks Extend Gains for Ninth Day in Year-End Rally",
     "link": "https://www.bloomberg.com/news/articles/2026-12-30/european-stocks-climb-as-fourth-straight-yearly-gain-beckons"
-  },
-  {
-    "title": "AI Warnings Trigger a Push to Replace World’s Cryptography",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-30/ai-warnings-trigger-a-push-to-replace-the-world-s-cryptography"
   },
   {
     "title": "Palo Alto, Anthropic, and NRG All Rise",
@@ -560,32 +588,24 @@
     "link": "https://www.bloomberg.com/news/videos/2026-12-30/tech-faces-rocky-ride-in-dc-says-cleo-capital-s-kunst-video"
   },
   {
-    "title": "CoreWeave Prepares for Another Dizzying Year in AI Demand",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-30/coreweave-prepares-for-another-dizzying-year-in-ai-demand"
+    "title": "Farage’s Millions and Burnham’s Ascent: the UK Year in Numbers",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-31/farage-s-millions-and-burnham-s-ascent-the-uk-year-in-numbers"
   },
   {
-    "title": "China Set to Start With Measured Retaliation Over US Chip Curbs",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-30/china-set-to-start-with-measured-retaliation-over-us-chip-curbs"
+    "title": "Trump Jolts Metal Markets With 15% Tariff on Refined Copper",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1"
   },
   {
-    "title": "Dixon Retains Display Business Targets Despite Scrapped China JV",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-30/dixon-retains-display-business-targets-despite-scrapped-china-jv"
+    "title": "China Factory Activity Ends 2026 in Contraction as AI Boom Cools",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-31/china-s-factory-activity-ends-2026-with-third-monthly-decline"
   },
   {
-    "title": "Singapore Cyberattacks Expose Millions of Records as AI Fuels Hacking Threats",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-30/singapore-cyberattacks-expose-millions-of-records-as-ai-fuels-hacking-threats"
+    "title": "India’s Central Bank Flags Concerns Over Rising Household Debt",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-31/india-s-central-bank-flags-concerns-over-rising-household-debt"
   },
   {
-    "title": "SK Hynix Plans to Spend $7 Billion on ASML Chipmaking Gear",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear"
-  },
-  {
-    "title": "South Korea Blocks Naver’s Takeover of Top Crypto Exchange",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-blocks-naver-s-takeover-of-top-crypto-exchange"
-  },
-  {
-    "title": "Huawei Touts Sales Record and Massive AI Chip Demand",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand"
+    "title": "South Korea Inflation Accelerates, Testing BOK After Three Hikes",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-inflation-accelerates-testing-bok-after-three-hikes"
   },
   {
     "title": "Fed Minutes Show All Officials Supported December Rate Hike",
@@ -618,22 +638,6 @@
   {
     "title": "Maersk Sees Delays Worsen at South Africa’s Key Durban Port",
     "link": "https://www.bloomberg.com/news/articles/2026-12-30/maersk-sees-delays-worsen-at-south-africa-s-key-durban-port"
-  },
-  {
-    "title": "UK House Prices End 2026 With Another Fall, Nationwide Says",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-30/uk-house-prices-end-2026-with-another-decline-nationwide-says"
-  },
-  {
-    "title": "WEF Founder Schwab Says He Won’t Attend 2027 Davos Meeting",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-30/wef-founder-schwab-says-he-won-t-attend-2027-davos-meeting"
-  },
-  {
-    "title": "Japan’s Takaichi Touts Stock Gain Benefits for Wider Economy",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-30/japan-s-takaichi-touts-stock-gain-benefits-for-broader-economy"
-  },
-  {
-    "title": "China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits"
   },
   {
     "title": "Job titles of the future: Neural implant trainer",
@@ -676,6 +680,10 @@
     "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
   },
   {
+    "title": "The EPA won’t pull the plug on its online archive just yet",
+    "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
+  },
+  {
     "title": "Trump signs ban on prediction market gambling involving war and death",
     "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
   },
@@ -710,9 +718,5 @@
   {
     "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
-  },
-  {
-    "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-    "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale"
   }
 ]
