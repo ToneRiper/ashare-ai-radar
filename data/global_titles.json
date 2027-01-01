@@ -192,6 +192,10 @@
     "link": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/"
   },
   {
+    "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+    "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html"
+  },
+  {
     "title": "Restaurant bankruptcies hit record high in 2026",
     "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
   },
@@ -306,10 +310,6 @@
   {
     "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
     "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html"
-  },
-  {
-    "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
-    "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html"
   },
   {
     "title": "China's factory activity contracts for a third straight month",
@@ -428,6 +428,10 @@
     "link": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html"
   },
   {
+    "title": "The government squeezes in one more startup stake before 2027",
+    "link": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
+  },
+  {
     "title": "AI is coming up with math that even experts find strange",
     "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
   },
@@ -440,7 +444,7 @@
     "link": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/"
   },
   {
-    "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+    "title": "The next wave of fusion power startups promises to do it cheaper and faster",
     "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"
   },
   {
@@ -504,8 +508,32 @@
     "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
   },
   {
-    "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
-    "link": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/"
+    "title": "China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill",
+    "link": "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law"
+  },
+  {
+    "title": "Smiggle, Chemist Warehouse Are Latest Australian Hacking Targets",
+    "link": "https://www.bloomberg.com/news/articles/2027-01-01/smiggle-chemist-warehouse-are-latest-australian-hacking-targets"
+  },
+  {
+    "title": "Joe Gatto and Syntilay Launch 3D-Printed Shoe",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-31/joe-gatto-and-syntilay-launch-3d-printed-shoe-video"
+  },
+  {
+    "title": "Virginia Is Fifth State to Declare Emergency After Cyberattacks",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-31/virginia-is-fifth-state-to-declare-emergency-after-cyberattacks"
+  },
+  {
+    "title": "AI Chip Supply Constraints May Persist Through 2027: Sandra Rivera",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video"
+  },
+  {
+    "title": "The Year Ahead in AI: More Agents, IPOs and Wake-Up Calls",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-31/the-year-ahead-in-ai-more-agents-ipos-and-wake-up-calls"
+  },
+  {
+    "title": "Gary Gensler on IPO Market Outlook for 2027",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-on-ipo-market-outlook-for-2027-video"
   },
   {
     "title": "Ross Perot Jr on AI boom, Data Centers and His Father's Legacy | The David Rubenstein Show",
@@ -540,36 +568,24 @@
     "link": "https://www.bloomberg.com/news/videos/2026-12-31/what-fed-watcher-lou-crandall-learned-in-his-career-video"
   },
   {
-    "title": "Singapore Healthcare a Key Area of Cyber Attacks, Minister Says",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-healthcare-a-key-area-of-cyber-attacks-minister-says"
+    "title": "Lagarde Enters 2027 With Inflation Still Far From ECB’s 2% Goal",
+    "link": "https://www.bloomberg.com/news/articles/2027-01-01/lagarde-2027-inflation-european-central-bank-ecb-goal"
   },
   {
-    "title": "Maybank Singapore Cyber Hacker Exploited Authentication Gaps",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-30/maybank-singapore-hacker-exploited-online-authentication-flaws"
+    "title": "Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50%",
+    "link": "https://www.bloomberg.com/news/articles/2027-01-01/trump-double-kitchen-cabinet-bathroom-vanities-tariffs"
   },
   {
-    "title": "Sunrise CEO Warns on US-China Critical Minerals Feud",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-31/sunrise-ceo-warns-on-us-china-critical-minerals-feud-video"
+    "title": "RBI Chief Sees Limited Hit to India’s Growth From Rate Hike",
+    "link": "https://www.bloomberg.com/news/articles/2027-01-01/rbi-chief-sees-limited-hit-to-india-s-growth-from-rate-hike"
   },
   {
-    "title": "Italy Startup Domyn Said to Make Last-Minute AI Gigafactory Bid",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-30/italy-startup-domyn-said-to-make-last-minute-ai-gigafactory-bid"
+    "title": "Japan’s Takaichi Vows to Boost Economy Through Fiscal Policy",
+    "link": "https://www.bloomberg.com/news/articles/2027-01-01/japan-takaichi-economy-fiscal-policy-investment-corporate-growth-rising-wages"
   },
   {
-    "title": "Brookfield and CDK Reach Debt Revamp Deal Giving It More Time",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-30/brookfield-and-cdk-reach-debt-revamp-deal-giving-it-more-time"
-  },
-  {
-    "title": "AI Warnings Trigger a Push to Replace World’s Cryptography",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-30/ai-warnings-trigger-a-push-to-replace-the-world-s-cryptography"
-  },
-  {
-    "title": "Musk Says SpaceX’s Anthropic Access Restored After Dispute",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt"
-  },
-  {
-    "title": "Hacker steals Gemini AI code, alarming security experts",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-30/hacker-steals-gemini-ai-code-alarming-security-experts-video"
+    "title": "South Korea Exports Rise for 19th Month as Chip Boom Endures",
+    "link": "https://www.bloomberg.com/news/articles/2027-01-01/south-korea-exports-rise-for-19th-month-on-historic-chip-boom"
   },
   {
     "title": "US to Kick Off New Year With a Shrinking Population, Census Says",
@@ -596,6 +612,10 @@
     "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-initial-jobless-claims-muted-at-188-000-in-christmas-week"
   },
   {
+    "title": "China Growth Slows to 4.6% as Xi Projects Confidence for 2027",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-31/china-growth-slows-to-4-6-as-xi-projects-confidence-for-2027"
+  },
+  {
     "title": "How the US Economy, Job Market and Inflation Look Heading Into 2027",
     "link": "https://www.bloomberg.com/news/articles/2026-12-31/how-the-us-economy-job-market-and-inflation-look-heading-into-2027"
   },
@@ -606,18 +626,6 @@
   {
     "title": "SNB Refrained From Currency Interventions in Third Quarter",
     "link": "https://www.bloomberg.com/news/articles/2026-12-31/snb-refrained-from-currency-interventions-in-third-quarter"
-  },
-  {
-    "title": "China Factory Activity Ends 2026 in Contraction as AI Boom Cools",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-31/china-s-factory-activity-ends-2026-with-third-monthly-decline"
-  },
-  {
-    "title": "India’s Central Bank Flags Concerns Over Rising Household Debt",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-31/india-s-central-bank-flags-concerns-over-rising-household-debt"
-  },
-  {
-    "title": "South Korea Inflation Accelerates, Testing BOK After Three Hikes",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-inflation-accelerates-testing-bok-after-three-hikes"
   },
   {
     "title": "How Copenhagen charts a path forward for clean shipping",
